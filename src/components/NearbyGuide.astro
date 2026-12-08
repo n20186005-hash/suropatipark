@@ -1,4 +1,5 @@
 ---
+import { cikiniVisits } from "../data/cikini-visits";
 import BaseLayout from "../layouts/BaseLayout.astro";
 import NearbyHeader from "./NearbyHeader.astro";
 import NearbyFooter from "./NearbyFooter.astro";
@@ -9,6 +10,7 @@ import {
 
 const { lang, place } = Astro.props as { lang: Locale; place: Place };
 const en = lang === "en";
+const detail = cikiniVisits[place.slug];
 const name = local(place.name, lang);
 const description = local(place.story, lang);
 const plan = local(place.plan, lang);
@@ -31,6 +33,7 @@ const etiquette = place.type === "worship"
   ? en ? "Ask at the entrance about flash photography and access to temporary exhibition rooms." : "Tanyakan di pintu masuk tentang lampu kilat dan akses ke ruang pamer sementara."
   : en ? "Leave the path clear when stopping for photos and use marked crossings between stops." : "Sisakan ruang di jalur saat berhenti memotret dan gunakan penyeberangan resmi.";
 const faq = [
+  ...(detail?.faq ?? []).map(([question, answer]) => [local(question, lang), local(answer, lang)]),
   [en ? `Where do I enter ${name}?` : `Dari mana akses ke ${name}?`, en ? `Start at ${place.address}, ${place.area}. ${transport}` : `Mulai dari ${place.address}, ${place.area}. ${transport}`],
   [en ? "What should I see first?" : "Apa yang sebaiknya dilihat lebih dulu?", plan],
   [en ? "When can I visit?" : "Kapan bisa berkunjung?", opening],
@@ -58,7 +61,7 @@ const schema = {
         <h1>{name}</h1>
         <p class="hero-lede">{description}</p>
         <div class="hero-actions">
-          <a class="button button--solid" href={map}>{en ? "See on Google Maps" : "Lihat di Google Maps"} ↗</a>
+          <a class="button button--solid" href={map}>{en ? `Map of ${name}` : `Peta ${name}`} ↗</a>
           <a class="button button--ghost" href="#reviews">{en ? "Visitor reviews" : "Ulasan pengunjung"}</a>
         </div>
         <dl class="hero-facts">
@@ -76,8 +79,9 @@ const schema = {
     <section class="guide-about">
       <div class="intro-copy">
         <h2>{en ? `About ${name}` : `Tentang ${name}`}</h2>
-        <p>{description}</p>
-        {facts?.manager && <p><strong>{en ? "Managed by" : "Pengelola"}</strong> · <a href={facts.source}>{local(facts.manager, lang)} ↗</a></p>}
+        <p>{detail ? local(detail.manager, lang) : description}</p>
+        {detail && <p>{description} <a href={detail.source}>{en ? "Management source" : "Sumber pengelolaan"} ↗</a></p>}
+        {!detail && facts?.manager && <p><strong>{en ? "Managed by" : "Pengelola"}</strong> · <a href={facts.source}>{local(facts.manager, lang)} ↗</a></p>}
       </div>
     </section>
 
@@ -85,8 +89,9 @@ const schema = {
       <section>
         <h2>{en ? "Plan your visit" : "Rencanakan kunjungan"}</h2>
         <p>{plan}</p>
+        {detail && <p>{local(detail.tips, lang)}</p>}
         <h3>{en ? "What to look for" : "Yang menarik untuk dilihat"}</h3>
-        <p>{alt}.</p>
+        <p>{detail ? local(detail.highlights, lang) : alt + "."}</p>
       </section>
       <section>
         <h2>{en ? "Visitor information" : "Informasi dasar"}</h2>
@@ -104,17 +109,20 @@ const schema = {
         <p><a href={directions(place)}>{en ? "Directions from Suropati Park" : "Rute dari Taman Suropati"} ↗</a></p>
       </section>
       <section>
+        {detail && <><h2>{en ? "History and architecture" : "Sejarah dan arsitektur"}</h2><p>{local(detail.history, lang)}</p></>}
         <h2>{en ? "Suggested route" : "Rute kunjungan"}</h2>
         <ol>
+          {detail ? detail.steps.map(step => <li>{local(step, lang)}</li>) : <>
           <li>{en ? "Begin at" : "Mulai di"} {place.address}.</li>
           <li>{plan}</li>
           <li>{en ? "Continue to" : "Lanjutkan ke"} <a href={guidePath(lang, nearby[0].slug)}>{local(nearby[0].name, lang)}</a>.</li>
+          </>}
         </ol>
       </section>
       <section>
         <h2>{en ? "Before you go" : "Sebelum berangkat"}</h2><p>{etiquette}</p>
         <h3>{en ? "Photography" : "Sudut foto"}</h3>
-        <p>{en ? `Use the scene in the guide photo as a reference: ${alt}. Choose a position on the public path where you can stop without blocking access.` : `Gunakan pemandangan pada foto panduan sebagai acuan: ${alt}. Pilih posisi di jalur umum yang memungkinkan Anda berhenti tanpa menghalangi akses.`}</p>
+        <p>{detail ? local(detail.photo, lang) : en ? `Use the scene in the guide photo as a reference: ${alt}. Choose a position on the public path where you can stop without blocking access.` : `Gunakan pemandangan pada foto panduan sebagai acuan: ${alt}. Pilih posisi di jalur umum yang memungkinkan Anda berhenti tanpa menghalangi akses.`}</p>
         <h3>{en ? "Where to stay" : "Kawasan untuk menginap"}</h3><p>{local(place.stay, lang)}</p>
       </section>
       <section id="reviews">
@@ -125,7 +133,7 @@ const schema = {
       <section>
         <h2>{en ? "Address and map" : "Alamat dan peta"}</h2>
         <address>{address}</address>
-        <p><a class="button button--solid" href={map}>{en ? "Open map" : "Buka peta"} ↗</a></p>
+        <p><a class="button button--solid" href={map}>{en ? `Open map of ${name}` : `Buka peta ${name}`} ↗</a></p>
       </section>
       <section class="guide-faq">
         <h2>{en ? "Frequently asked questions" : "Pertanyaan umum"}</h2>
