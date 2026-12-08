@@ -1,4 +1,5 @@
 ---
+import observations from "../data/nearby-observations.json";
 import { cikiniVisits } from "../data/cikini-visits";
 import BaseLayout from "../layouts/BaseLayout.astro";
 import NearbyHeader from "./NearbyHeader.astro";
@@ -11,6 +12,7 @@ import {
 const { lang, place } = Astro.props as { lang: Locale; place: Place };
 const en = lang === "en";
 const detail = cikiniVisits[place.slug];
+const notes = (observations as Partial<Record<string, {look: string[]; photo: string[]}>>)[place.slug];
 const name = local(place.name, lang);
 const description = local(place.story, lang);
 const plan = local(place.plan, lang);
@@ -21,7 +23,8 @@ const map = mapLink(place);
 const pair = guidePath(otherLanguage(lang), place.slug);
 const address = place.address + ", " + place.area + ", Jakarta";
 const nearby = related(place);
-const title = en ? `${name}, Jakarta: Visit & Directions` : `${name}, Jakarta: Panduan dan Akses`;
+const nameWithCity = /Jakarta/i.test(name) ? name : `${name}, Jakarta`;
+const title = en ? `${nameWithCity}: Visit & Directions` : `${nameWithCity}: Panduan dan Akses`;
 const opening = facts?.hours ? local(facts.hours, lang)
   : en ? "Check the visitor schedule on the day you plan to go." : "Lihat jadwal kunjungan untuk tanggal yang Anda pilih.";
 const fee = facts?.fee ? local(facts.fee, lang)
@@ -33,6 +36,8 @@ const etiquette = place.type === "worship"
   ? en ? "Ask at the entrance about flash photography and access to temporary exhibition rooms." : "Tanyakan di pintu masuk tentang lampu kilat dan akses ke ruang pamer sementara."
   : en ? "Leave the path clear when stopping for photos and use marked crossings between stops." : "Sisakan ruang di jalur saat berhenti memotret dan gunakan penyeberangan resmi.";
 const faq = [
+  [en ? "Where do I find the entry cost?" : "Di mana melihat biaya masuk?", fee],
+  [en ? "How do I get here from Suropati Park?" : "Bagaimana cara menuju lokasi dari Taman Suropati?", transport],
   ...(detail?.faq ?? []).map(([question, answer]) => [local(question, lang), local(answer, lang)]),
   [en ? `Where do I enter ${name}?` : `Dari mana akses ke ${name}?`, en ? `Start at ${place.address}, ${place.area}. ${transport}` : `Mulai dari ${place.address}, ${place.area}. ${transport}`],
   [en ? "What should I see first?" : "Apa yang sebaiknya dilihat lebih dulu?", plan],
@@ -76,9 +81,9 @@ const schema = {
       </figure>
     </section>
 
-    <section class="guide-about">
+    <section class="guide-about" aria-labelledby="guide-about-title">
       <div class="intro-copy">
-        <h2>{en ? `About ${name}` : `Tentang ${name}`}</h2>
+        <h2 id="guide-about-title">{en ? `About ${name}` : `Tentang ${name}`}</h2>
         <p>{detail ? local(detail.manager, lang) : description}</p>
         {detail && <p>{description} <a href={detail.source}>{en ? "Management source" : "Sumber pengelolaan"} ↗</a></p>}
         {!detail && facts?.manager && <p><strong>{en ? "Managed by" : "Pengelola"}</strong> · <a href={facts.source}>{local(facts.manager, lang)} ↗</a></p>}
@@ -87,19 +92,25 @@ const schema = {
 
     <div class="guide-content">
       <section>
-        <h2>{en ? "Plan your visit" : "Rencanakan kunjungan"}</h2>
+        <h2>{en ? "Explore the site" : "Jelajahi tempat ini"}</h2>
+        <p>{detail ? local(detail.highlights, lang) : alt + "."}</p>
+        <h3>{en ? "Visit tips" : "Saran kunjungan"}</h3>
         <p>{plan}</p>
         {detail && <p>{local(detail.tips, lang)}</p>}
-        <h3>{en ? "What to look for" : "Yang menarik untuk dilihat"}</h3>
-        <p>{detail ? local(detail.highlights, lang) : alt + "."}</p>
       </section>
       <section>
         <h2>{en ? "Visitor information" : "Informasi dasar"}</h2>
-        <dl class="guide-facts">
-          <div><dt>{en ? "Address" : "Alamat"}</dt><dd>{address}</dd></div>
-          <div><dt>{en ? "Type" : "Jenis"}</dt><dd>{category}</dd></div>
-          {facts?.manager && <div><dt>{en ? "Management" : "Pengelola"}</dt><dd>{local(facts.manager, lang)}</dd></div>}
-        </dl>
+        <table class="guide-facts">
+          <caption class="sr-only">{en ? `Visitor facts for ${name}` : `Informasi dasar ${name}`}</caption>
+          <tbody>
+            <tr><th scope="row">{en ? "Name" : "Nama"}</th><td>{name}</td></tr>
+            <tr><th scope="row">{en ? "Address" : "Alamat"}</th><td>{address}</td></tr>
+            <tr><th scope="row">{en ? "Type" : "Jenis"}</th><td>{category}</td></tr>
+            <tr><th scope="row">{en ? "Area" : "Kawasan"}</th><td>{place.area}</td></tr>
+            {facts?.manager && <tr><th scope="row">{en ? "Management" : "Pengelola"}</th><td>{local(facts.manager, lang)}</td></tr>}
+            <tr><th scope="row">{en ? "Map" : "Peta"}</th><td><a href={map}>{name} ↗</a></td></tr>
+          </tbody>
+        </table>
         <h3 id="hours">{en ? "Opening hours" : "Jam buka"}</h3><p>{opening}</p>
         <h3>{en ? "Admission" : "Tiket dan biaya"}</h3><p>{fee}</p>
         {facts && <p><a href={facts.source}>{en ? "Official visitor information" : "Informasi dari pengelola"} ↗</a></p>}
@@ -109,7 +120,10 @@ const schema = {
         <p><a href={directions(place)}>{en ? "Directions from Suropati Park" : "Rute dari Taman Suropati"} ↗</a></p>
       </section>
       <section>
-        {detail && <><h2>{en ? "History and architecture" : "Sejarah dan arsitektur"}</h2><p>{local(detail.history, lang)}</p></>}
+        <h2>{en ? "History, architecture and culture" : "Sejarah, arsitektur dan budaya"}</h2>
+        <p>{detail ? local(detail.history, lang) : notes ? local(notes.look, lang) : description}</p>
+      </section>
+      <section>
         <h2>{en ? "Suggested route" : "Rute kunjungan"}</h2>
         <ol>
           {detail ? detail.steps.map(step => <li>{local(step, lang)}</li>) : <>
@@ -122,7 +136,7 @@ const schema = {
       <section>
         <h2>{en ? "Before you go" : "Sebelum berangkat"}</h2><p>{etiquette}</p>
         <h3>{en ? "Photography" : "Sudut foto"}</h3>
-        <p>{detail ? local(detail.photo, lang) : en ? `Use the scene in the guide photo as a reference: ${alt}. Choose a position on the public path where you can stop without blocking access.` : `Gunakan pemandangan pada foto panduan sebagai acuan: ${alt}. Pilih posisi di jalur umum yang memungkinkan Anda berhenti tanpa menghalangi akses.`}</p>
+        <p>{detail ? local(detail.photo, lang) : notes ? local(notes.photo, lang) : en ? `Use the scene in the guide photo as a reference: ${alt}. Choose a position on the public path where you can stop without blocking access.` : `Gunakan pemandangan pada foto panduan sebagai acuan: ${alt}. Pilih posisi di jalur umum yang memungkinkan Anda berhenti tanpa menghalangi akses.`}</p>
         <h3>{en ? "Where to stay" : "Kawasan untuk menginap"}</h3><p>{local(place.stay, lang)}</p>
       </section>
       <section id="reviews">
@@ -167,8 +181,9 @@ const schema = {
   .guide-content ol { list-style:decimal; padding-left:1.5rem; }
   .guide-content ul { list-style:disc; padding-left:1.5rem; }
   .guide-content a:not(.button), .guide-about a, figcaption a { text-decoration:underline; text-underline-offset:.2em; }
-  .guide-facts div { display:grid; grid-template-columns:minmax(6rem, 1fr) 3fr; gap:.8rem; border-top:1px solid var(--line); padding-block:.65rem; }
-  .guide-facts dt { font-weight:700; }
+  .guide-facts {width:100%; border-collapse:collapse; overflow-wrap:anywhere;}
+  .guide-facts :is(th,td) {border-top:1px solid var(--line); padding:.65rem .55rem; vertical-align:top; text-align:left;}
+  .guide-facts th {width:32%; font-weight:700;}
   .guide-faq .faq-list summary { grid-template-columns:1fr auto; min-height:44px; }
   #hours { scroll-margin-top:6rem; }
 </style>
