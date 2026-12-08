@@ -1,0 +1,16 @@
+---
+import Logo from "./Logo.astro";
+import type { Locale } from "../data/nearby";
+const { lang } = Astro.props as { lang: Locale };
+const en = lang === "en";
+const home = en ? "/en/" : "/";
+---
+<footer class="site-footer">
+  <div class="footer-brand"><Logo compact href={home} /><p>{en ? "An independent, non-profit visitor guide to Taman Suropati and Jakarta." : "Panduan pengunjung independen dan nirlaba untuk Taman Suropati dan Jakarta."}</p></div>
+  <div class="footer-source"><p class="eyebrow">{en ? "JAKARTA VISITOR GUIDE" : "PANDUAN PENGUNJUNG JAKARTA"}</p><a href={home}>{en ? "Taman Suropati visitor information" : "Informasi kunjungan Taman Suropati"}</a></div>
+  <div class="footer-meta"><p>© 2026 Suropati Park Guide.</p><div class="footer-legal-links">
+    <a href={en ? "/en/privacy/" : "/privasi/"}>{en ? "Privacy" : "Privasi"}</a>
+    <a href={en ? "/en/terms/" : "/syarat-layanan/"}>{en ? "Terms" : "Syarat"}</a>
+    <a href={en ? "/en/cookies/" : "/pengaturan-cookie/"}>{en ? "Cookies" : "Cookie"}</a>
+  </div></div>
+</footer>

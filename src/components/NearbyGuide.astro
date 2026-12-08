@@ -1,0 +1,165 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import NearbyHeader from "./NearbyHeader.astro";
+import NearbyFooter from "./NearbyFooter.astro";
+import {
+  directions, guidePath, local, mapLink, otherLanguage, related, types, visitFacts,
+  type Locale, type Place,
+} from "../data/nearby";
+
+const { lang, place } = Astro.props as { lang: Locale; place: Place };
+const en = lang === "en";
+const name = local(place.name, lang);
+const description = local(place.story, lang);
+const plan = local(place.plan, lang);
+const alt = local(place.alt, lang);
+const facts = visitFacts(place);
+const category = local(types[place.type], lang);
+const map = mapLink(place);
+const pair = guidePath(otherLanguage(lang), place.slug);
+const address = place.address + ", " + place.area + ", Jakarta";
+const nearby = related(place);
+const title = en ? `${name}, Jakarta: Visit & Directions` : `${name}, Jakarta: Panduan dan Akses`;
+const opening = facts?.hours ? local(facts.hours, lang)
+  : en ? "Check the visitor schedule on the day you plan to go." : "Lihat jadwal kunjungan untuk tanggal yang Anda pilih.";
+const fee = facts?.fee ? local(facts.fee, lang)
+  : en ? "For exhibitions, events or interior access, check the entry terms for your visit." : "Untuk pameran, acara atau akses ke dalam, lihat ketentuan masuk untuk kunjungan Anda.";
+const transport = local(place.transport, lang);
+const etiquette = place.type === "worship"
+  ? en ? "Cover shoulders and knees, keep voices low, and ask before photographing worshippers." : "Tutup bahu dan lutut, pelankan suara, dan minta izin sebelum memotret orang yang beribadah."
+  : place.type === "museum" || place.type === "arts"
+  ? en ? "Ask at the entrance about flash photography and access to temporary exhibition rooms." : "Tanyakan di pintu masuk tentang lampu kilat dan akses ke ruang pamer sementara."
+  : en ? "Leave the path clear when stopping for photos and use marked crossings between stops." : "Sisakan ruang di jalur saat berhenti memotret dan gunakan penyeberangan resmi.";
+const faq = [
+  [en ? `Where do I enter ${name}?` : `Dari mana akses ke ${name}?`, en ? `Start at ${place.address}, ${place.area}. ${transport}` : `Mulai dari ${place.address}, ${place.area}. ${transport}`],
+  [en ? "What should I see first?" : "Apa yang sebaiknya dilihat lebih dulu?", plan],
+  [en ? "When can I visit?" : "Kapan bisa berkunjung?", opening],
+  [en ? "What should I know before taking photos?" : "Apa yang perlu diperhatikan sebelum memotret?", etiquette],
+  [en ? "What can I visit on the same outing?" : "Apa yang bisa dikunjungi dalam perjalanan yang sama?",
+    nearby.map(p => local(p.name, lang)).join(" · ")],
+];
+const schema = {
+  "@context": "https://schema.org", "@type": "TouristAttraction", name, description,
+  inLanguage: lang,
+  url: new URL(guidePath(lang, place.slug), Astro.site).href,
+  image: new URL(place.image, Astro.site).href,
+  address: {"@type": "PostalAddress", streetAddress: place.address, addressLocality: "Jakarta", addressCountry: "ID"},
+  hasMap: map,
+  ...(place.coordinates ? {geo: {"@type": "GeoCoordinates", latitude: place.coordinates[0], longitude: place.coordinates[1]}} : {}),
+};
+---
+<BaseLayout {title} {description} {lang} alternate={pair} image={place.image}>
+  <NearbyHeader {lang} slug={place.slug} />
+  <script is:inline type="application/ld+json" set:html={JSON.stringify(schema).replace(/</g, "\\u003c")}></script>
+  <main id="guide-main">
+    <section class="hero guide-hero">
+      <div class="hero-copy">
+        <a class="eyebrow eyebrow--clay directory-link" href={guidePath(lang)}>{en ? "Nearby places" : "Tempat sekitar"} <span aria-hidden="true">↗</span></a>
+        <h1>{name}</h1>
+        <p class="hero-lede">{description}</p>
+        <div class="hero-actions">
+          <a class="button button--solid" href={map}>{en ? "See on Google Maps" : "Lihat di Google Maps"} ↗</a>
+          <a class="button button--ghost" href="#reviews">{en ? "Visitor reviews" : "Ulasan pengunjung"}</a>
+        </div>
+        <dl class="hero-facts">
+          <div><dt>{en ? "Area" : "Kawasan"}</dt><dd>{place.area}</dd></div>
+          <div><dt>{en ? "Type" : "Jenis"}</dt><dd>{category}</dd></div>
+          <div><dt>{en ? "Hours" : "Jam kunjungan"}</dt><dd>{facts?.hours ? opening : <a href="#hours">{en ? "Visitor information" : "Info kunjungan"}</a>}</dd></div>
+        </dl>
+      </div>
+      <figure class="hero-image framed-photo">
+        <img src={place.image} {alt} fetchpriority="high" width={place.width} height={place.height} />
+        <figcaption><span>{alt}</span><a href={place.photoSource}>{en ? "Photo source" : "Sumber foto"} ↗</a></figcaption>
+      </figure>
+    </section>
+
+    <section class="guide-about">
+      <div class="intro-copy">
+        <h2>{en ? `About ${name}` : `Tentang ${name}`}</h2>
+        <p>{description}</p>
+        {facts?.manager && <p><strong>{en ? "Managed by" : "Pengelola"}</strong> · <a href={facts.source}>{local(facts.manager, lang)} ↗</a></p>}
+      </div>
+    </section>
+
+    <div class="guide-content">
+      <section>
+        <h2>{en ? "Plan your visit" : "Rencanakan kunjungan"}</h2>
+        <p>{plan}</p>
+        <h3>{en ? "What to look for" : "Yang menarik untuk dilihat"}</h3>
+        <p>{alt}.</p>
+      </section>
+      <section>
+        <h2>{en ? "Visitor information" : "Informasi dasar"}</h2>
+        <dl class="guide-facts">
+          <div><dt>{en ? "Address" : "Alamat"}</dt><dd>{address}</dd></div>
+          <div><dt>{en ? "Type" : "Jenis"}</dt><dd>{category}</dd></div>
+          {facts?.manager && <div><dt>{en ? "Management" : "Pengelola"}</dt><dd>{local(facts.manager, lang)}</dd></div>}
+        </dl>
+        <h3 id="hours">{en ? "Opening hours" : "Jam buka"}</h3><p>{opening}</p>
+        <h3>{en ? "Admission" : "Tiket dan biaya"}</h3><p>{fee}</p>
+        {facts && <p><a href={facts.source}>{en ? "Official visitor information" : "Informasi dari pengelola"} ↗</a></p>}
+      </section>
+      <section>
+        <h2>{en ? "Getting there" : "Cara menuju lokasi"}</h2><p>{transport}</p>
+        <p><a href={directions(place)}>{en ? "Directions from Suropati Park" : "Rute dari Taman Suropati"} ↗</a></p>
+      </section>
+      <section>
+        <h2>{en ? "Suggested route" : "Rute kunjungan"}</h2>
+        <ol>
+          <li>{en ? "Begin at" : "Mulai di"} {place.address}.</li>
+          <li>{plan}</li>
+          <li>{en ? "Continue to" : "Lanjutkan ke"} <a href={guidePath(lang, nearby[0].slug)}>{local(nearby[0].name, lang)}</a>.</li>
+        </ol>
+      </section>
+      <section>
+        <h2>{en ? "Before you go" : "Sebelum berangkat"}</h2><p>{etiquette}</p>
+        <h3>{en ? "Photography" : "Sudut foto"}</h3>
+        <p>{en ? `Use the scene in the guide photo as a reference: ${alt}. Choose a position on the public path where you can stop without blocking access.` : `Gunakan pemandangan pada foto panduan sebagai acuan: ${alt}. Pilih posisi di jalur umum yang memungkinkan Anda berhenti tanpa menghalangi akses.`}</p>
+        <h3>{en ? "Where to stay" : "Kawasan untuk menginap"}</h3><p>{local(place.stay, lang)}</p>
+      </section>
+      <section id="reviews">
+        <h2>{en ? "Visitor reviews" : "Ulasan pengunjung"}</h2>
+        <p>{en ? "See recent visitor photos, ratings and comments on the listing for this place." : "Lihat foto terbaru, penilaian dan komentar pengunjung pada entri tempat ini."}</p>
+        <a class="button button--ghost" href={map}>{en ? `Reviews of ${name}` : `Ulasan ${name}`} ↗</a>
+      </section>
+      <section>
+        <h2>{en ? "Address and map" : "Alamat dan peta"}</h2>
+        <address>{address}</address>
+        <p><a class="button button--solid" href={map}>{en ? "Open map" : "Buka peta"} ↗</a></p>
+      </section>
+      <section class="guide-faq">
+        <h2>{en ? "Frequently asked questions" : "Pertanyaan umum"}</h2>
+        <div class="faq-list">
+          {faq.map(([question, answer]) => <details><summary><strong>{question}</strong><i aria-hidden="true">+</i></summary><p>{answer}</p></details>)}
+        </div>
+      </section>
+      <section>
+        <h2>{en ? "Continue exploring" : "Lanjutkan menjelajah"}</h2>
+        <ul>{nearby.map(candidate => <li><a href={guidePath(lang, candidate.slug)}>{local(candidate.name, lang)}</a></li>)}</ul>
+        <p><a href={guidePath(lang)}>{en ? "All nearby places" : "Semua tempat sekitar"} →</a></p>
+        <p><a href={place.source}>{en ? "Background and location reference" : "Rujukan sejarah dan lokasi"} ↗</a></p>
+      </section>
+    </div>
+  </main>
+  <NearbyFooter {lang} />
+</BaseLayout>
+<style>
+  .guide-hero { min-height:0; padding-block:clamp(3rem, 7vw, 7rem); }
+  .guide-hero h1 { font-size:clamp(2.7rem, 6vw, 6.4rem); line-height:.98; }
+  .guide-hero .hero-facts { margin-top:2rem; }
+  .guide-hero .hero-image { width:100%; }
+  .guide-hero .hero-image img { height:auto; aspect-ratio:4 / 3; object-fit:contain; background:var(--sand); }
+  .guide-about { background:var(--canopy); color:var(--paper); padding:clamp(2rem, 5vw, 5rem) max(4.2vw, 20px); }
+  .guide-content { width:min(100% - 40px, 52rem); margin:auto; padding-block:2rem 5rem; }
+  .guide-content section { padding-block:1.7rem; border-bottom:1px solid var(--line); scroll-margin-top:5rem; }
+  .guide-content h2 { font:400 clamp(2rem, 4vw, 3rem) / 1.1 var(--font-display); margin:0 0 .9rem; }
+  .guide-content h3 { margin:1.2rem 0 .25rem; font-weight:700; }
+  .guide-content p, .guide-content li, .guide-content dd { line-height:1.75; }
+  .guide-content ol { list-style:decimal; padding-left:1.5rem; }
+  .guide-content ul { list-style:disc; padding-left:1.5rem; }
+  .guide-content a:not(.button), .guide-about a, figcaption a { text-decoration:underline; text-underline-offset:.2em; }
+  .guide-facts div { display:grid; grid-template-columns:minmax(6rem, 1fr) 3fr; gap:.8rem; border-top:1px solid var(--line); padding-block:.65rem; }
+  .guide-facts dt { font-weight:700; }
+  .guide-faq .faq-list summary { grid-template-columns:1fr auto; min-height:44px; }
+  #hours { scroll-margin-top:6rem; }
+</style>

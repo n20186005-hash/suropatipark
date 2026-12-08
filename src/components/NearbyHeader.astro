@@ -1,0 +1,20 @@
+---
+import Logo from "./Logo.astro";
+import { guidePath, otherLanguage, type Locale } from "../data/nearby";
+const { lang, slug } = Astro.props as { lang: Locale; slug?: string };
+const en = lang === "en";
+const home = en ? "/en/" : "/";
+const other = otherLanguage(lang);
+---
+<a class="skip-link" href="#guide-main">{en ? "Skip to content" : "Lewati ke isi utama"}</a>
+<header class="site-header policy-header">
+  <Logo href={home} />
+  <nav class="desktop-nav" aria-label={en ? "Main navigation" : "Navigasi utama"}>
+    <a href={home}>Taman Suropati</a>
+    <a href={guidePath(lang)} aria-current={!slug ? "page" : undefined}>{en ? "Nearby places" : "Tempat sekitar"}</a>
+  </nav>
+  <div class="header-actions">
+    <a class="language-switch" href={guidePath(other, slug)} lang={other} hreflang={other}
+      aria-label={en ? "Bahasa Indonesia" : "English"}>{other.toUpperCase()}</a>
+  </div>
+</header>

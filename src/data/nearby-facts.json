@@ -1,0 +1,261 @@
+{
+  "taman-menteng": {
+    "source": "https://distamhut.jakarta.go.id/v140/t602/a15add399193d816fd0492d78da7d27a",
+    "manager": [
+      "Dinas Pertamanan dan Hutan Kota DKI Jakarta",
+      "Jakarta Parks and Urban Forest Department"
+    ]
+  },
+  "taman-situ-lembang": {
+    "source": "https://distamhut.jakarta.go.id/v140/t602/a15add399193d816fd0492d78da7d27a",
+    "manager": [
+      "Dinas Pertamanan dan Hutan Kota DKI Jakarta",
+      "Jakarta Parks and Urban Forest Department"
+    ]
+  },
+  "museum-perumusan-naskah-proklamasi": {
+    "source": "https://iha.kemenbud.go.id/portfolio/museum-perumusan-naskah-proklamasi/",
+    "manager": [
+      "Indonesian Heritage Agency, Kementerian Kebudayaan",
+      "Indonesian Heritage Agency, Ministry of Culture"
+    ],
+    "hours": [
+      "Selasa–Minggu, 08.00–16.00 WIB",
+      "Tuesday–Sunday, 08:00–16:00 WIB"
+    ]
+  },
+  "museum-sumpah-pemuda": {
+    "source": "https://iha.kemenbud.go.id/portfolio/museum-sumpah-pemuda/",
+    "manager": [
+      "Indonesian Heritage Agency, Kementerian Kebudayaan",
+      "Indonesian Heritage Agency, Ministry of Culture"
+    ],
+    "hours": [
+      "Selasa–Minggu, 08.00–16.00 WIB",
+      "Tuesday–Sunday, 08:00–16:00 WIB"
+    ]
+  },
+  "museum-kebangkitan-nasional": {
+    "source": "https://iha.kemenbud.go.id/portfolio/museum-kebangkitan-nasional/",
+    "manager": [
+      "Indonesian Heritage Agency, Kementerian Kebudayaan",
+      "Indonesian Heritage Agency, Ministry of Culture"
+    ],
+    "hours": [
+      "Selasa–Minggu, 08.00–16.00 WIB",
+      "Tuesday–Sunday, 08:00–16:00 WIB"
+    ]
+  },
+  "museum-joang-45": {
+    "source": "https://enjoy.jakarta.go.id/article/gedung-joeang-45",
+    "manager": [
+      "Dinas Kebudayaan DKI Jakarta",
+      "Jakarta Cultural Department"
+    ],
+    "hours": [
+      "Selasa–Minggu, 09.00–15.00 WIB menurut Jakarta Tourism.",
+      "Tuesday–Sunday, 09:00–15:00 WIB, as listed by Jakarta Tourism."
+    ]
+  },
+  "taman-ismail-marzuki": {
+    "source": "https://enjoy.jakarta.go.id/article/taman-ismail-marzuki-pusat-seni-budaya-dan-kreativitas",
+    "manager": [
+      "Unit Pengelola Pusat Kesenian Jakarta Taman Ismail Marzuki, Dinas Kebudayaan DKI Jakarta",
+      "Taman Ismail Marzuki Jakarta Arts Centre Management Unit, Jakarta Cultural Department"
+    ],
+    "hours": [
+      "Perpustakaan, ruang pamer dan pertunjukan memiliki jadwal masing-masing.",
+      "The library, exhibition spaces and performances follow separate schedules."
+    ],
+    "fee": [
+      "Lihat ketentuan tiket pada acara yang dipilih.",
+      "Check ticket terms for your chosen event."
+    ]
+  },
+  "galeri-nasional": {
+    "source": "https://gni.kemenbud.go.id/kunjungi-kami",
+    "manager": [
+      "Indonesian Heritage Agency, Kementerian Kebudayaan",
+      "Indonesian Heritage Agency, Ministry of Culture"
+    ],
+    "hours": [
+      "Lihat jadwal pameran tetap dan pameran temporer pada laman kunjungan.",
+      "See the visit page for permanent and temporary exhibition schedules."
+    ],
+    "fee": [
+      "Tiket tersedia di galeri atau melalui kanal pemesanan yang ditautkan oleh galeri.",
+      "Tickets are available at the gallery or through the booking channels it lists."
+    ]
+  },
+  "museum-nasional": {
+    "source": "https://www.museumnasional.or.id/layanan-blu/",
+    "manager": [
+      "Indonesian Heritage Agency, Kementerian Kebudayaan",
+      "Indonesian Heritage Agency, Ministry of Culture"
+    ],
+    "hours": [
+      "Selasa–Kamis 08.00–18.00, Jumat–Minggu 08.00–20.00 WIB. Tutup Senin dan libur nasional.",
+      "Tuesday–Thursday 08:00–18:00, Friday–Sunday 08:00–20:00 WIB. Closed Mondays and national holidays."
+    ],
+    "fee": [
+      "Dewasa WNI Rp50.000, pelajar WNI Rp30.000, pengunjung asing Rp150.000. ImersifA Rp35.000 tambahan.",
+      "Indonesian adults Rp50,000, Indonesian school students Rp30,000, international visitors Rp150,000. ImersifA costs an additional Rp35,000."
+    ]
+  },
+  "museum-bank-indonesia": {
+    "source": "https://www.bi.go.id/en/layanan/kunjungan-bi/default.aspx",
+    "manager": [
+      "Bank Indonesia",
+      "Bank Indonesia"
+    ],
+    "hours": [
+      "Selasa–Minggu, 08.00–15.30 WIB. Tutup Senin dan libur nasional.",
+      "Tuesday–Sunday, 08:00–15:30 WIB. Closed Mondays and national holidays."
+    ],
+    "fee": [
+      "Rp5.000 per orang. Pelajar dan mahasiswa dapat menunjukkan kartu pelajar untuk masuk gratis.",
+      "Rp5,000 per person. Students may present a valid student card for free entry."
+    ]
+  },
+  "museum-bank-mandiri": {
+    "source": "https://museum.kemenbud.go.id/museum/profile/Museum%20Mandiri",
+    "manager": [
+      "Bank Mandiri",
+      "Bank Mandiri"
+    ]
+  },
+  "lapangan-banteng": {
+    "source": "https://pusat.jakarta.go.id/kelurahan/kelurahan-pasar-baru/fasilitas/taman-hutan-kota/taman-lapangan-banteng",
+    "hours": [
+      "Pemkot Jakarta Pusat mencantumkan buka 24 jam setiap hari.",
+      "Central Jakarta’s municipal website lists the park as open 24 hours daily."
+    ]
+  },
+  "museum-tekstil": {
+    "source": "https://jdih.jakarta.go.id/dokumenPeraturanDirectory/0031/2025PERGUB003123.pdf",
+    "manager": [
+      "Dinas Kebudayaan DKI Jakarta",
+      "Jakarta Cultural Department"
+    ]
+  },
+  "museum-taman-prasasti": {
+    "source": "https://jdih.jakarta.go.id/dokumenPeraturanDirectory/0031/2025PERGUB003123.pdf",
+    "manager": [
+      "Dinas Kebudayaan DKI Jakarta",
+      "Jakarta Cultural Department"
+    ]
+  },
+  "museum-sejarah-jakarta": {
+    "source": "https://jdih.jakarta.go.id/dokumenPeraturanDirectory/0031/2025PERGUB003123.pdf",
+    "manager": [
+      "Dinas Kebudayaan DKI Jakarta",
+      "Jakarta Cultural Department"
+    ]
+  },
+  "museum-bahari": {
+    "source": "https://jdih.jakarta.go.id/dokumenPeraturanDirectory/0031/2025PERGUB003123.pdf",
+    "manager": [
+      "Dinas Kebudayaan DKI Jakarta",
+      "Jakarta Cultural Department"
+    ]
+  },
+  "museum-wayang": {
+    "source": "https://dinaskebudayaan.jakarta.go.id/museum/museum-wayang/550/551",
+    "manager": [
+      "Unit Pengelola Museum Seni Jakarta",
+      "Jakarta Art Museums Management Unit"
+    ]
+  },
+  "museum-seni-rupa-dan-keramik": {
+    "source": "https://smartcity.jakarta.go.id/id/blog/05-2026-rekomendasi-spot-liburan-mei-2026-jakarta/",
+    "manager": [
+      "Dinas Kebudayaan DKI Jakarta",
+      "Jakarta Cultural Department"
+    ],
+    "fee": [
+      "Jakarta Smart City mencantumkan Rp10.000 Selasa–Jumat dan Rp15.000 akhir pekan untuk tarif umum lokal, Rp5.000 untuk anak atau pelajar, dan Rp50.000 untuk wisatawan mancanegara.",
+      "Jakarta Smart City lists Rp10,000 Tuesday–Friday and Rp15,000 on weekends for local general admission, Rp5,000 for children or students, and Rp50,000 for international visitors."
+    ]
+  },
+  "tebet-eco-park": {
+    "source": "https://tebetecopark.id/informasi",
+    "manager": [
+      "Dinas Pertamanan dan Hutan Kota DKI Jakarta",
+      "Jakarta Parks and Urban Forest Department"
+    ],
+    "hours": [
+      "Setiap hari, 06.00–11.00 dan 13.00–18.00 WIB.",
+      "Daily, 06:00–11:00 and 13:00–18:00 WIB."
+    ],
+    "fee": [
+      "Gratis.",
+      "Free admission."
+    ]
+  },
+  "monas": {
+    "source": "https://enjoy.jakarta.go.id/article/monumen-nasional-monas",
+    "hours": [
+      "Tugu Selasa–Minggu, 08.00–18.00 WIB; Senin tutup. Puncak memiliki jadwal terpisah.",
+      "Tower Tuesday–Sunday, 08:00–18:00 WIB; closed Mondays. The summit has a separate schedule."
+    ],
+    "fee": [
+      "Tarif dewasa menurut Jakarta Tourism: Rp8.000 untuk museum dan cawan, Rp24.000 termasuk puncak.",
+      "Adult fares listed by Jakarta Tourism: Rp8,000 for the museum and lower platform, Rp24,000 including the summit."
+    ]
+  },
+  "tugu-proklamasi": {
+    "source": "https://jdih.jakarta.go.id/dokumenPeraturanDirectory/0031/2021KEPGUB00311205.pdf"
+  },
+  "sarinah": {
+    "source": "https://www.parekrafjakpus.com/destinasi/sarinah-thamrin",
+    "manager": [
+      "PT Sarinah",
+      "PT Sarinah"
+    ],
+    "hours": [
+      "Panduan wisata Jakarta Pusat mencantumkan 10.00–22.00 WIB.",
+      "Central Jakarta’s visitor guide lists 10:00–22:00 WIB."
+    ],
+    "fee": [
+      "Masuk ke pusat belanja gratis.",
+      "Free entry to the shopping centre."
+    ]
+  },
+  "masjid-istiqlal": {
+    "source": "https://turis.istiqlal.or.id/",
+    "manager": [
+      "Badan Pengelola Masjid Istiqlal",
+      "Istiqlal Mosque Management Board"
+    ],
+    "hours": [
+      "Gunakan registrasi wisata resmi dan ikuti jadwal dari petugas.",
+      "Use official visitor registration and follow the schedule provided by mosque staff."
+    ]
+  },
+  "stadion-utama-gelora-bung-karno": {
+    "source": "https://reservation.gbk.id/venue/id_stadion-utama",
+    "manager": [
+      "Pusat Pengelolaan Kompleks Gelora Bung Karno (PPKGBK)",
+      "Gelora Bung Karno Complex Management Centre (PPKGBK)"
+    ],
+    "hours": [
+      "Akses tribun mengikuti jadwal acara atau pemesanan resmi.",
+      "Access to the stands follows event schedules or official reservations."
+    ],
+    "fee": [
+      "Tiket acara mengikuti penyelenggara.",
+      "Event ticket prices are set by the organiser."
+    ]
+  },
+  "gedung-kesenian-jakarta": {
+    "source": "https://dinaskebudayaan.jakarta.go.id/si-gaya/content/uploads/data-infodownload/PROSEDUR_PENGGUNAAN_GEDUNG_PERTUNJUKAN_SENI_BUDAYA_UP_GPSB_Tahun_20244.pdf",
+    "manager": [
+      "Unit Pengelola Gedung Pertunjukan Seni Budaya",
+      "Jakarta Performing Arts Venues Management Unit"
+    ],
+    "hours": [
+      "Akses ruang pertunjukan mengikuti jadwal acara.",
+      "The auditorium opens for scheduled events."
+    ]
+  }
+}

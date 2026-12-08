@@ -1,0 +1,49 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import NearbyHeader from "./NearbyHeader.astro";
+import NearbyFooter from "./NearbyFooter.astro";
+import { groups, guidePath, local, otherLanguage, types, type Locale } from "../data/nearby";
+const { lang } = Astro.props as { lang: Locale };
+const en = lang === "en";
+const title = en ? "Places to Visit Near Suropati Park | Jakarta Guide" : "Tempat Wisata Sekitar Taman Suropati | Panduan Jakarta";
+const description = en
+  ? "Plan walks in Menteng and outings to museums, parks and heritage sites across Jakarta, starting at Suropati Park."
+  : "Rencanakan jalan kaki di Menteng serta kunjungan ke museum, taman, dan situs bersejarah Jakarta dari Taman Suropati.";
+---
+<BaseLayout {lang} {title} {description} alternate={guidePath(otherLanguage(lang))}>
+  <NearbyHeader {lang} />
+  <main id="guide-main" class="nearby-directory">
+    <section class="policy-hero">
+      <p class="eyebrow eyebrow--clay">TAMAN SUROPATI · JAKARTA</p>
+      <h1>{en ? "Places to visit near Suropati Park" : "Tempat wisata sekitar Taman Suropati"}</h1>
+      <p>{description}</p>
+      <nav class="directory-jumps" aria-label={en ? "Areas" : "Kawasan"}>
+        {groups.map((group, index) => <a class="button button--ghost" href={`#area-${index}`}>{local(group.name, lang)}</a>)}
+      </nav>
+    </section>
+    {groups.map((group, index) => (
+      <section class="around-section directory-area" id={`area-${index}`}>
+        <div class="around-head"><h2>{local(group.name, lang)}</h2></div>
+        <div class="directory-grid">
+          {group.places.map(place => <article>
+            <a href={guidePath(lang, place.slug)}>
+              <img src={place.image} alt={local(place.alt, lang)} loading="lazy" width="640" height="420" />
+              <p class="eyebrow">{local(types[place.type], lang)} · {place.area}</p>
+              <h3>{local(place.name, lang)} <span aria-hidden="true">↗</span></h3>
+            </a>
+          </article>)}
+        </div>
+      </section>
+    ))}
+  </main>
+  <NearbyFooter {lang} />
+</BaseLayout>
+<style>
+  .directory-jumps { display:flex; flex-wrap:wrap; gap:.65rem; margin-top:1.5rem; }
+  .directory-area { padding-block:3rem; scroll-margin-top:6rem; }
+  .directory-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr)); gap:1.5rem; }
+  .directory-grid article { border-bottom:1px solid var(--line); padding-bottom:1rem; }
+  .directory-grid img { width:100%; height:auto; aspect-ratio: 3 / 2; object-fit:cover; margin-bottom:.8rem; }
+  .directory-grid h3 { font-family:var(--font-display); font-size:1.5rem; margin:.35rem 0 0; }
+  .directory-grid a:hover h3 { color:var(--clay); }
+</style>

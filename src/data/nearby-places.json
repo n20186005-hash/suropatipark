@@ -1,0 +1,1169 @@
+[
+  {
+    "slug": "taman-menteng",
+    "name": [
+      "Taman Menteng",
+      "Menteng Park"
+    ],
+    "area": "Menteng",
+    "type": "park",
+    "address": "Jalan HOS Cokroaminoto",
+    "story": [
+      "Taman ini menempati bekas Stadion Menteng. Rumah kaca dan lapangan terbuka memberi kawasan ini fungsi baru sebagai ruang rekreasi warga.",
+      "The park occupies the former Menteng Stadium site. Its glasshouses and open courts give the old sports ground a new function as neighbourhood recreation space."
+    ],
+    "plan": [
+      "Mulai dari sisi HOS Cokroaminoto, susuri taman ke rumah kaca, lalu berhenti di tepi lapangan untuk melihat kehidupan sore warga.",
+      "Enter from HOS Cokroaminoto, walk towards the glasshouses, then pause at the edge of the courts to watch the neighbourhood in the late afternoon."
+    ],
+    "alt": [
+      "Jalur taman, tanaman, dan pepohonan di Taman Menteng",
+      "Paths, plants and trees at Menteng Park"
+    ],
+    "transport": [
+      "Dari Taman Suropati, susuri trotoar Menteng menuju Jalan HOS Cokroaminoto; rumah kaca menandai area taman.",
+      "From Suropati Park, follow the Menteng pavements towards HOS Cokroaminoto; the glasshouses mark the park."
+    ],
+    "stay": [
+      "Pilih Menteng atau Cikini jika ingin memulai dari Taman Suropati dan menjelajah dengan berjalan kaki.",
+      "Stay in Menteng or Cikini if you want to start at Suropati Park and explore on foot."
+    ],
+    "image": "/images/nearby/taman-menteng.jpg",
+    "width": 960,
+    "height": 720,
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Taman_Menteng_JKT.jpg",
+    "source": "https://en.wikipedia.org/wiki/Menteng_Park",
+    "coordinates": [
+      -6.19403,
+      106.83259
+    ]
+  },
+  {
+    "slug": "taman-situ-lembang",
+    "name": [
+      "Taman Situ Lembang",
+      "Situ Lembang Park"
+    ],
+    "area": "Menteng",
+    "type": "park",
+    "address": "Jalan Lembang 65",
+    "story": [
+      "Kolam di tengah taman menjadi orientasi utama. Jalur tepinya menawarkan suasana yang berbeda dari persimpangan terbuka di Taman Suropati.",
+      "The pond is the park’s central landmark. Its waterside path feels different from the open junction around Suropati Park."
+    ],
+    "plan": [
+      "Ikuti tepi kolam hingga mendapat pandangan melintasi air, lalu kembali lewat sisi jalan yang berbeda untuk melihat rumah-rumah Menteng.",
+      "Follow the water’s edge until you get a clear view across the pond, then return by a different street to see more of Menteng’s houses."
+    ],
+    "alt": [
+      "Kolam dan pepohonan Taman Situ Lembang",
+      "Pond and trees at Situ Lembang Park"
+    ],
+    "transport": [
+      "Dari Taman Suropati, berjalan melalui jalan lingkungan Menteng menuju Jalan Lembang, lalu ikuti akses di tepi kolam.",
+      "From Suropati Park, follow Menteng’s neighbourhood streets to Jalan Lembang and use the access by the pond."
+    ],
+    "stay": [
+      "Pilih Menteng atau Cikini jika ingin memulai dari Taman Suropati dan menjelajah dengan berjalan kaki.",
+      "Stay in Menteng or Cikini if you want to start at Suropati Park and explore on foot."
+    ],
+    "image": "/images/nearby/taman-situ-lembang.jpg",
+    "width": 597,
+    "height": 900,
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Taman_Situ_Lembang.jpg",
+    "source": "https://en.wikipedia.org/wiki/Situ_Lembang_Park",
+    "coordinates": [
+      -6.19834,
+      106.835153
+    ]
+  },
+  {
+    "slug": "museum-perumusan-naskah-proklamasi",
+    "name": [
+      "Museum Perumusan Naskah Proklamasi",
+      "Proclamation Text Museum"
+    ],
+    "area": "Menteng",
+    "type": "museum",
+    "address": "Jalan Imam Bonjol 1",
+    "story": [
+      "Di rumah yang ditempati Tadashi Maeda ini, para pemimpin Indonesia menyusun teks Proklamasi pada Agustus 1945.",
+      "Indonesian leaders drafted the Proclamation here in August 1945, in the house occupied by Tadashi Maeda."
+    ],
+    "plan": [
+      "Mulai dari fasad di Imam Bonjol, ikuti urutan peristiwa di ruang pamer, lalu bandingkan kisah penyusunan teks dengan lokasi pembacaannya di Tugu Proklamasi.",
+      "Start at the Imam Bonjol facade, follow the sequence of events inside, then compare the drafting story with the reading site at the Proclamation Monument."
+    ],
+    "alt": [
+      "Gedung Museum Perumusan Naskah Proklamasi",
+      "The house of the Proclamation Text Museum"
+    ],
+    "transport": [
+      "Dari Taman Suropati, arahkan langkah ke Jalan Imam Bonjol dan cari nomor 1. Museum bertempat di rumah lama, terpisah dari Tugu Proklamasi.",
+      "From Suropati Park, head to Jalan Imam Bonjol and look for number 1. This museum occupies a house at a separate site from the Proclamation Monument."
+    ],
+    "stay": [
+      "Pilih Menteng atau Cikini jika ingin memulai dari Taman Suropati dan menjelajah dengan berjalan kaki.",
+      "Stay in Menteng or Cikini if you want to start at Suropati Park and explore on foot."
+    ],
+    "image": "/images/nearby/museum-perumusan-naskah-proklamasi.jpg",
+    "width": 960,
+    "height": 720,
+    "photoSource": "https://commons.wikimedia.org/wiki/File:ProclamationMuseum.jpg",
+    "source": "https://en.wikipedia.org/wiki/Formulation_of_Proclamation_Text_Museum",
+    "coordinates": [
+      -6.2004,
+      106.8311
+    ]
+  },
+  {
+    "slug": "tugu-proklamasi",
+    "name": [
+      "Tugu Proklamasi",
+      "Proclamation Monument"
+    ],
+    "area": "Menteng",
+    "type": "monument",
+    "address": "Jalan Proklamasi",
+    "story": [
+      "Kompleks ini menandai lokasi pembacaan Proklamasi Kemerdekaan pada 17 Agustus 1945. Patung Sukarno dan Mohammad Hatta menghadap lapangan.",
+      "This complex marks the place where Indonesia’s independence proclamation was read on 17 August 1945. Statues of Sukarno and Mohammad Hatta face the grounds."
+    ],
+    "plan": [
+      "Masuk dari Jalan Proklamasi, ambil posisi di tengah lapangan untuk melihat susunan monumen, lalu dekati bagian depan untuk membaca keterangannya.",
+      "Enter from Jalan Proklamasi, view the arrangement of the monument from the grounds, then move closer to read its inscriptions."
+    ],
+    "alt": [
+      "Tugu di kompleks Proklamasi, Jakarta",
+      "Marker at the Proclamation Monument complex, Jakarta"
+    ],
+    "transport": [
+      "Jika berangkat dari Taman Suropati, bandingkan jalur pejalan kaki melalui Menteng dengan perjalanan kendaraan, lalu gunakan pintu di jalan yang tercantum.",
+      "From Suropati Park, compare the walking route through Menteng with a ride, then use the entrance on the listed street."
+    ],
+    "stay": [
+      "Pilih Menteng atau Cikini jika ingin memulai dari Taman Suropati dan menjelajah dengan berjalan kaki.",
+      "Stay in Menteng or Cikini if you want to start at Suropati Park and explore on foot."
+    ],
+    "image": "/images/nearby/tugu-proklamasi.jpg",
+    "width": 600,
+    "height": 900,
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Tugu_Proklamasi.jpg",
+    "source": "https://id.wikipedia.org/wiki/Tugu_Proklamasi",
+    "coordinates": null
+  },
+  {
+    "slug": "museum-joang-45",
+    "name": [
+      "Museum Joang 45",
+      "Joang ’45 Museum"
+    ],
+    "area": "Menteng",
+    "type": "museum",
+    "address": "Jalan Menteng Raya 31",
+    "story": [
+      "Bekas Hotel Schomper ini menjadi tempat pendidikan politik pemuda pada masa pendudukan Jepang. Koleksinya menempatkan gerakan pemuda dalam kisah kemerdekaan.",
+      "The former Schomper Hotel served as a site of political education for young people during the Japanese occupation. Its collection places youth movements in the independence story."
+    ],
+    "plan": [
+      "Perhatikan beranda bekas hotel sebelum masuk, lalu cari dokumen dan kendaraan yang menghubungkan bangunan ini dengan masa revolusi.",
+      "Look at the former hotel veranda before entering, then seek out documents and vehicles that connect the building with the independence struggle."
+    ],
+    "alt": [
+      "Bangunan Museum Joang 45 di Menteng Raya",
+      "The Joang ’45 Museum building on Menteng Raya"
+    ],
+    "transport": [
+      "Jika berangkat dari Taman Suropati, bandingkan jalur pejalan kaki melalui Menteng dengan perjalanan kendaraan, lalu gunakan pintu di jalan yang tercantum.",
+      "From Suropati Park, compare the walking route through Menteng with a ride, then use the entrance on the listed street."
+    ],
+    "stay": [
+      "Pilih Menteng atau Cikini jika ingin memulai dari Taman Suropati dan menjelajah dengan berjalan kaki.",
+      "Stay in Menteng or Cikini if you want to start at Suropati Park and explore on foot."
+    ],
+    "image": "/images/nearby/museum-joang-45.jpg",
+    "width": 560,
+    "height": 278,
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Gedung_Joang_45.jpg",
+    "source": "https://id.wikipedia.org/wiki/Gedung_Joang_%2745",
+    "coordinates": null
+  },
+  {
+    "slug": "taman-ismail-marzuki",
+    "name": [
+      "Taman Ismail Marzuki",
+      "Taman Ismail Marzuki Arts Centre"
+    ],
+    "area": "Cikini",
+    "type": "arts",
+    "address": "Jalan Cikini Raya 73",
+    "story": [
+      "Pusat seni Jakarta ini mempertemukan teater, pameran dan kegiatan sastra. Nama Ismail Marzuki mengingatkan peran musik dalam sejarah kota.",
+      "Jakarta’s arts centre brings theatre, exhibitions and literary activity together. Its name honours composer Ismail Marzuki and recalls music’s place in the city’s history."
+    ],
+    "plan": [
+      "Masuk dari Cikini Raya, lihat papan agenda, lalu arahkan kunjungan ke ruang pamer atau pertunjukan yang sesuai jadwal.",
+      "Enter from Cikini Raya, read the programme board, then head to the exhibition or performance space that fits your visit."
+    ],
+    "alt": [
+      "Kompleks Taman Ismail Marzuki di Cikini",
+      "Taman Ismail Marzuki complex in Cikini"
+    ],
+    "transport": [
+      "Gunakan KRL ke Stasiun Cikini, lalu berjalan di Cikini Raya menuju pintu kompleks.",
+      "Take the KRL to Cikini Station and walk along Cikini Raya to the complex entrance."
+    ],
+    "stay": [
+      "Pilih Menteng atau Cikini jika ingin memulai dari Taman Suropati dan menjelajah dengan berjalan kaki.",
+      "Stay in Menteng or Cikini if you want to start at Suropati Park and explore on foot."
+    ],
+    "image": "/images/nearby/taman-ismail-marzuki.jpg",
+    "width": 1100,
+    "height": 825,
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Plaza_Taman_Ismail_Marzuki.jpg",
+    "source": "https://en.wikipedia.org/wiki/Taman_Ismail_Marzuki",
+    "coordinates": null
+  },
+  {
+    "slug": "museum-ahmad-yani",
+    "name": [
+      "Museum Sasmita Loka Ahmad Yani",
+      "Ahmad Yani Museum"
+    ],
+    "area": "Menteng",
+    "type": "museum",
+    "address": "Jalan Lembang D58",
+    "story": [
+      "Bekas rumah Ahmad Yani menyimpan benda pribadi dan memberi konteks rumah tangga pada peristiwa awal Oktober 1965.",
+      "Ahmad Yani’s former home preserves personal belongings and provides a domestic setting for understanding the events of early October 1965."
+    ],
+    "plan": [
+      "Amati tata ruang rumah, baca keterangan koleksi menurut urutan waktu, lalu lanjutkan ke Situ Lembang jika ingin beristirahat di ruang terbuka.",
+      "Observe the home’s layout, read the collection labels in chronological order, then continue to Situ Lembang for a break outdoors."
+    ],
+    "alt": [
+      "Bekas rumah Ahmad Yani yang menjadi museum",
+      "Ahmad Yani’s former residence, now a museum"
+    ],
+    "transport": [
+      "Jika berangkat dari Taman Suropati, bandingkan jalur pejalan kaki melalui Menteng dengan perjalanan kendaraan, lalu gunakan pintu di jalan yang tercantum.",
+      "From Suropati Park, compare the walking route through Menteng with a ride, then use the entrance on the listed street."
+    ],
+    "stay": [
+      "Pilih Menteng atau Cikini jika ingin memulai dari Taman Suropati dan menjelajah dengan berjalan kaki.",
+      "Stay in Menteng or Cikini if you want to start at Suropati Park and explore on foot."
+    ],
+    "image": "/images/nearby/museum-ahmad-yani.jpg",
+    "width": 960,
+    "height": 720,
+    "photoSource": "https://commons.wikimedia.org/wiki/File:MuseumSasmitaLoka1.jpg",
+    "source": "https://en.wikipedia.org/wiki/Sasmita_Loka_Ahmad_Yani_Museum",
+    "coordinates": [
+      -6.20458611,
+      106.83656667
+    ]
+  },
+  {
+    "slug": "museum-ah-nasution",
+    "name": [
+      "Museum Sasmitaloka A.H. Nasution",
+      "A.H. Nasution Museum"
+    ],
+    "area": "Menteng",
+    "type": "museum",
+    "address": "Jalan Teuku Umar 40",
+    "story": [
+      "Museum rumah ini menampilkan kehidupan A.H. Nasution dan menempatkan peristiwa 1965 dalam konteks ruang keluarga dan kediaman sehari-hari.",
+      "This house museum presents A.H. Nasution’s life and places the events of 1965 in the setting of a family home."
+    ],
+    "plan": [
+      "Kenali teras dari Teuku Umar, lalu ikuti keterangan foto dan ruang keluarga sebelum membandingkannya dengan Museum Ahmad Yani.",
+      "Find the veranda from Teuku Umar, then follow the photographs and family rooms before comparing this visit with the Ahmad Yani Museum."
+    ],
+    "alt": [
+      "Rumah Museum A.H. Nasution di Menteng",
+      "The A.H. Nasution museum house in Menteng"
+    ],
+    "transport": [
+      "Jika berangkat dari Taman Suropati, bandingkan jalur pejalan kaki melalui Menteng dengan perjalanan kendaraan, lalu gunakan pintu di jalan yang tercantum.",
+      "From Suropati Park, compare the walking route through Menteng with a ride, then use the entrance on the listed street."
+    ],
+    "stay": [
+      "Pilih Menteng atau Cikini jika ingin memulai dari Taman Suropati dan menjelajah dengan berjalan kaki.",
+      "Stay in Menteng or Cikini if you want to start at Suropati Park and explore on foot."
+    ],
+    "image": "/images/nearby/museum-ah-nasution.jpg",
+    "width": 960,
+    "height": 720,
+    "photoSource": "https://commons.wikimedia.org/wiki/File:MuseumJendralAHNasution.jpg",
+    "source": "https://id.wikipedia.org/wiki/Museum_Sasmitaloka_Jenderal_Besar_DR._A.H._Nasution",
+    "coordinates": null
+  },
+  {
+    "slug": "pasar-antik-jalan-surabaya",
+    "name": [
+      "Pasar Antik Jalan Surabaya",
+      "Jalan Surabaya Antique Market"
+    ],
+    "area": "Menteng",
+    "type": "market",
+    "address": "Jalan Surabaya",
+    "story": [
+      "Deretan kios pinggir jalan dikenal dengan barang antik dan koleksi seperti piringan hitam. Tata letak linear membuatnya mudah dinikmati dari satu ujung.",
+      "This strip of roadside stalls is known for antiques and collectables such as records. Its linear layout makes it easy to browse from one end."
+    ],
+    "plan": [
+      "Berjalanlah menyusuri satu sisi kios, bandingkan kondisi barang, lalu tanyakan asal dan harganya sebelum membeli.",
+      "Walk along one side of the stalls, compare the condition of items, and ask about provenance and price before buying."
+    ],
+    "alt": [
+      "Ruas Jalan Surabaya di kawasan pasar antik Menteng",
+      "Jalan Surabaya in Menteng’s antique market area"
+    ],
+    "transport": [
+      "Jika berangkat dari Taman Suropati, bandingkan jalur pejalan kaki melalui Menteng dengan perjalanan kendaraan, lalu gunakan pintu di jalan yang tercantum.",
+      "From Suropati Park, compare the walking route through Menteng with a ride, then use the entrance on the listed street."
+    ],
+    "stay": [
+      "Pilih Menteng atau Cikini jika ingin memulai dari Taman Suropati dan menjelajah dengan berjalan kaki.",
+      "Stay in Menteng or Cikini if you want to start at Suropati Park and explore on foot."
+    ],
+    "image": "/images/nearby/pasar-antik-jalan-surabaya.jpg",
+    "width": 960,
+    "height": 540,
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Ruas_Jalan_Surabaya.jpg",
+    "source": "https://id.wikipedia.org/wiki/Jalan_Surabaya",
+    "coordinates": null
+  },
+  {
+    "slug": "masjid-sunda-kelapa",
+    "name": [
+      "Masjid Agung Sunda Kelapa",
+      "Sunda Kelapa Grand Mosque"
+    ],
+    "area": "Menteng",
+    "type": "worship",
+    "address": "Jalan Taman Sunda Kelapa 16",
+    "story": [
+      "Masjid Menteng ini dikenal dengan arsitektur modern tanpa kubah besar. Nama Sunda Kelapa merujuk pada sejarah Jakarta sebagai kota pelabuhan.",
+      "This Menteng mosque is known for its modern design without a large dome. Its name recalls Jakarta’s history as a port city."
+    ],
+    "plan": [
+      "Lihat bentuk atap dari luar terlebih dahulu. Jika ingin masuk, pilih waktu di luar salat berjemaah dan ikuti arahan pengurus.",
+      "Look at the roofline from outside first. If you want to enter, choose a time outside congregational prayer and follow the caretakers’ directions."
+    ],
+    "alt": [
+      "Pintu masuk Masjid Agung Sunda Kelapa",
+      "Entrance to Sunda Kelapa Grand Mosque"
+    ],
+    "transport": [
+      "Jika berangkat dari Taman Suropati, bandingkan jalur pejalan kaki melalui Menteng dengan perjalanan kendaraan, lalu gunakan pintu di jalan yang tercantum.",
+      "From Suropati Park, compare the walking route through Menteng with a ride, then use the entrance on the listed street."
+    ],
+    "stay": [
+      "Pilih Menteng atau Cikini jika ingin memulai dari Taman Suropati dan menjelajah dengan berjalan kaki.",
+      "Stay in Menteng or Cikini if you want to start at Suropati Park and explore on foot."
+    ],
+    "image": "/images/nearby/masjid-sunda-kelapa.jpg",
+    "width": 960,
+    "height": 720,
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Masjid_Agung_Sunda_Kelapa%2C_Jakarta_%282010%29.jpg",
+    "source": "https://id.wikipedia.org/wiki/Masjid_Agung_Sunda_Kelapa",
+    "coordinates": null
+  },
+  {
+    "slug": "gereja-immanuel",
+    "name": [
+      "Gereja Immanuel Jakarta",
+      "Immanuel Church"
+    ],
+    "area": "Gambir",
+    "type": "worship",
+    "address": "Jalan Medan Merdeka Timur 10",
+    "story": [
+      "Gereja abad ke-19 ini mudah dikenali dari denah bundar, kubah dan serambi berkolom yang menghadap kawasan Gambir.",
+      "The nineteenth-century church is recognisable by its circular plan, dome and columned porch facing the Gambir area."
+    ],
+    "plan": [
+      "Lihat serambi dari seberang pada titik penyeberangan yang aman, lalu dekati pagar untuk membaca detail kolom. Atur kunjungan interior di luar ibadah.",
+      "View the porch from across the road near a safe crossing, then approach the gate to study the columns. Arrange interior visits outside services."
+    ],
+    "alt": [
+      "Kubah dan serambi Gereja Immanuel Jakarta",
+      "Dome and porch of Immanuel Church in Jakarta"
+    ],
+    "transport": [
+      "Dari Menteng, ambil kendaraan atau pilih halte TransJakarta di sisi Medan Merdeka yang sesuai dengan alamat. Lapangan Monas cukup luas untuk membuat sisi turun berpengaruh.",
+      "From Menteng, take a ride or select a TransJakarta stop on the side of Medan Merdeka closest to the address. Monas grounds are large enough for the drop-off side to matter."
+    ],
+    "stay": [
+      "Pilih Gambir atau Thamrin untuk menggabungkan kunjungan ini dengan Monas dan museum pusat kota.",
+      "Choose Gambir or Thamrin to combine this visit with Monas and the central museums."
+    ],
+    "image": "/images/nearby/gereja-immanuel.jpg",
+    "width": 1100,
+    "height": 825,
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Immanuel_Church_Jakarta.JPG",
+    "source": "https://id.wikipedia.org/wiki/Gereja_Immanuel_Jakarta",
+    "coordinates": [
+      -6.17674,
+      106.831999
+    ]
+  },
+  {
+    "slug": "katedral-jakarta",
+    "name": [
+      "Gereja Katedral Jakarta",
+      "Jakarta Cathedral"
+    ],
+    "area": "Sawah Besar",
+    "type": "worship",
+    "address": "Jalan Katedral 7B",
+    "story": [
+      "Menara runcing dan lengkung neo-Gotik membentuk siluet katedral. Letaknya di seberang Istiqlal membuat dua kompleks mudah dipadukan.",
+      "Pointed towers and Neo-Gothic arches define the cathedral’s skyline. Its position across from Istiqlal makes the two sites easy to pair."
+    ],
+    "plan": [
+      "Ambil pandangan lebar dari halaman, dekati pintu untuk melihat lengkungnya, dan sisakan waktu untuk menyeberang ke Istiqlal.",
+      "Take in the broad view from the grounds, approach the doorway to see its arches, and leave time to cross to Istiqlal."
+    ],
+    "alt": [
+      "Fasad dan menara Katedral Jakarta",
+      "Facade and towers of Jakarta Cathedral"
+    ],
+    "transport": [
+      "Stasiun KRL Juanda menjadi titik awal jalan kaki. Gunakan trotoar dan tempat penyeberangan resmi ke arah Pasar Baru atau Lapangan Banteng.",
+      "Use Juanda KRL station as a starting point on foot. Follow pavements and marked crossings towards Pasar Baru or Lapangan Banteng."
+    ],
+    "stay": [
+      "Pilih Gambir atau Thamrin untuk menggabungkan kunjungan ini dengan Monas dan museum pusat kota.",
+      "Choose Gambir or Thamrin to combine this visit with Monas and the central museums."
+    ],
+    "image": "/images/nearby/katedral-jakarta.jpg",
+    "width": 675,
+    "height": 900,
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Katedral_Jakarta.jpg",
+    "source": "https://en.wikipedia.org/wiki/Jakarta_Cathedral",
+    "coordinates": null
+  },
+  {
+    "slug": "monas",
+    "name": [
+      "Monumen Nasional",
+      "National Monument (Monas)"
+    ],
+    "area": "Gambir",
+    "type": "monument",
+    "address": "Medan Merdeka",
+    "story": [
+      "Tugu bermahkota api emas ini memperingati perjuangan kemerdekaan. Lapangan terbuka memberi jarak untuk melihat seluruh bentuk tugu.",
+      "The gold-flame monument commemorates the independence struggle. The open square gives you the distance to see its full profile."
+    ],
+    "plan": [
+      "Lihat siluet tugu dari lapangan, cari pintu untuk kunjungan bagian dalam, lalu pilih antara pameran sejarah dan tiket ke pelataran pandang sesuai waktu.",
+      "View the tower from the square, find the interior entrance, then choose between the history exhibits and observation deck according to your time."
+    ],
+    "alt": [
+      "Tugu dan api emas Monumen Nasional",
+      "National Monument and its golden flame"
+    ],
+    "transport": [
+      "Dari Menteng, ambil kendaraan atau pilih halte TransJakarta di sisi Medan Merdeka yang sesuai dengan alamat. Lapangan Monas cukup luas untuk membuat sisi turun berpengaruh.",
+      "From Menteng, take a ride or select a TransJakarta stop on the side of Medan Merdeka closest to the address. Monas grounds are large enough for the drop-off side to matter."
+    ],
+    "stay": [
+      "Pilih Gambir atau Thamrin untuk menggabungkan kunjungan ini dengan Monas dan museum pusat kota.",
+      "Choose Gambir or Thamrin to combine this visit with Monas and the central museums."
+    ],
+    "image": "/images/nearby/monas.jpg",
+    "width": 727,
+    "height": 900,
+    "photoSource": "https://id.wikipedia.org/wiki/Berkas:Merdeka_Square_Monas_02.jpg",
+    "source": "https://id.wikipedia.org/wiki/Monumen_Nasional",
+    "coordinates": null
+  },
+  {
+    "slug": "galeri-nasional",
+    "name": [
+      "Galeri Nasional Indonesia",
+      "National Gallery of Indonesia"
+    ],
+    "area": "Gambir",
+    "type": "arts",
+    "address": "Jalan Medan Merdeka Timur 14",
+    "story": [
+      "Galeri menampilkan seni rupa Indonesia dan menyelenggarakan pameran berganti. Bangunan lama dan ruang pamer memberi dua alasan untuk berkunjung.",
+      "The gallery shows Indonesian visual art and hosts changing exhibitions. Its historic buildings and galleries give visitors two reasons to stop."
+    ],
+    "plan": [
+      "Baca agenda sebelum berangkat, masuk dari Medan Merdeka Timur, lalu sisihkan waktu untuk satu pameran secara utuh.",
+      "Read the programme before leaving, enter from Medan Merdeka Timur, and set aside enough time to see one exhibition in full."
+    ],
+    "alt": [
+      "Kompleks Galeri Nasional Indonesia",
+      "National Gallery of Indonesia complex"
+    ],
+    "transport": [
+      "Dari Menteng, ambil kendaraan atau pilih halte TransJakarta di sisi Medan Merdeka yang sesuai dengan alamat. Lapangan Monas cukup luas untuk membuat sisi turun berpengaruh.",
+      "From Menteng, take a ride or select a TransJakarta stop on the side of Medan Merdeka closest to the address. Monas grounds are large enough for the drop-off side to matter."
+    ],
+    "stay": [
+      "Pilih Gambir atau Thamrin untuk menggabungkan kunjungan ini dengan Monas dan museum pusat kota.",
+      "Choose Gambir or Thamrin to combine this visit with Monas and the central museums."
+    ],
+    "image": "/images/nearby/galeri-nasional.jpg",
+    "width": 1100,
+    "height": 825,
+    "photoSource": "https://commons.wikimedia.org/wiki/File:National_Gallery_of_Indonesia.JPG",
+    "source": "https://en.wikipedia.org/wiki/National_Gallery_of_Indonesia",
+    "coordinates": null
+  },
+  {
+    "slug": "museum-nasional",
+    "name": [
+      "Museum Nasional Indonesia",
+      "National Museum of Indonesia"
+    ],
+    "area": "Gambir",
+    "type": "museum",
+    "address": "Jalan Medan Merdeka Barat 12",
+    "story": [
+      "Museum ini dikenal dengan koleksi arkeologi dan etnografi serta patung gajah di depan gedung. Koleksinya mencakup berbagai wilayah Indonesia.",
+      "Known for its archaeological and ethnographic collections and the elephant statue in front, the museum covers regions across Indonesia."
+    ],
+    "plan": [
+      "Mulai dari patung gajah, ambil peta ruang, lalu pilih kelompok benda seperti arca atau tekstil agar kunjungan tetap terarah.",
+      "Start at the elephant statue, pick up a floor plan, and focus on a group such as sculpture or textiles to give the visit a clear direction."
+    ],
+    "alt": [
+      "Bangunan Museum Nasional Indonesia",
+      "The National Museum of Indonesia building"
+    ],
+    "transport": [
+      "Dari Menteng, ambil kendaraan atau pilih halte TransJakarta di sisi Medan Merdeka yang sesuai dengan alamat. Lapangan Monas cukup luas untuk membuat sisi turun berpengaruh.",
+      "From Menteng, take a ride or select a TransJakarta stop on the side of Medan Merdeka closest to the address. Monas grounds are large enough for the drop-off side to matter."
+    ],
+    "stay": [
+      "Pilih Gambir atau Thamrin untuk menggabungkan kunjungan ini dengan Monas dan museum pusat kota.",
+      "Choose Gambir or Thamrin to combine this visit with Monas and the central museums."
+    ],
+    "image": "/images/nearby/museum-nasional.jpg",
+    "width": 960,
+    "height": 619,
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Jakarta_-_National_Museum_of_Indonesia.jpg",
+    "source": "https://en.wikipedia.org/wiki/National_Museum_of_Indonesia",
+    "coordinates": null
+  },
+  {
+    "slug": "gedung-kesenian-jakarta",
+    "name": [
+      "Gedung Kesenian Jakarta",
+      "Jakarta Arts Theatre"
+    ],
+    "area": "Sawah Besar",
+    "type": "arts",
+    "address": "Jalan Gedung Kesenian 1",
+    "story": [
+      "Teater bersejarah ini berada di dekat Pasar Baru. Skala fasadnya yang teratur memberi kontras dengan jalan pasar yang ramai.",
+      "This historic theatre stands near Pasar Baru. Its ordered facade contrasts with the busy market streets nearby."
+    ],
+    "plan": [
+      "Lihat fasad dari trotoar, baca jadwal pertunjukan, lalu lanjutkan ke Pasar Baru atau kembali pada jam pertunjukan.",
+      "View the facade from the pavement, check the performance schedule, then continue to Pasar Baru or return for a show."
+    ],
+    "alt": [
+      "Fasad Gedung Kesenian Jakarta",
+      "Facade of the Jakarta Arts Theatre"
+    ],
+    "transport": [
+      "Stasiun KRL Juanda menjadi titik awal jalan kaki. Gunakan trotoar dan tempat penyeberangan resmi ke arah Pasar Baru atau Lapangan Banteng.",
+      "Use Juanda KRL station as a starting point on foot. Follow pavements and marked crossings towards Pasar Baru or Lapangan Banteng."
+    ],
+    "stay": [
+      "Pilih Gambir atau Thamrin untuk menggabungkan kunjungan ini dengan Monas dan museum pusat kota.",
+      "Choose Gambir or Thamrin to combine this visit with Monas and the central museums."
+    ],
+    "image": "/images/nearby/gedung-kesenian-jakarta.jpg",
+    "width": 1100,
+    "height": 825,
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Gedung_Kesenian_Jakarta%2C_2018.jpg",
+    "source": "https://id.wikipedia.org/wiki/Gedung_Kesenian_Jakarta",
+    "coordinates": null
+  },
+  {
+    "slug": "lapangan-banteng",
+    "name": [
+      "Lapangan Banteng",
+      "Lapangan Banteng Park"
+    ],
+    "area": "Sawah Besar",
+    "type": "park",
+    "address": "Jalan Lapangan Banteng",
+    "story": [
+      "Ruang terbuka ini berpusat pada Monumen Pembebasan Irian Barat. Lapangan dan jalur sekeliling memungkinkan beberapa sudut pandang ke monumen.",
+      "This public space centres on the West Irian Liberation Monument. Its grounds and perimeter paths give several perspectives on the sculpture."
+    ],
+    "plan": [
+      "Mulai di jalur keliling, berjalan ke arah monumen untuk melihat figur utamanya, lalu kembali melalui sisi yang mengarah ke Katedral.",
+      "Begin along the perimeter, walk towards the monument to see its central figure, then return by the side nearest the cathedral."
+    ],
+    "alt": [
+      "Dinding prasasti dengan tanaman di Lapangan Banteng",
+      "Planted inscription wall at Lapangan Banteng"
+    ],
+    "transport": [
+      "Stasiun KRL Juanda menjadi titik awal jalan kaki. Gunakan trotoar dan tempat penyeberangan resmi ke arah Pasar Baru atau Lapangan Banteng.",
+      "Use Juanda KRL station as a starting point on foot. Follow pavements and marked crossings towards Pasar Baru or Lapangan Banteng."
+    ],
+    "stay": [
+      "Pilih Gambir atau Thamrin untuk menggabungkan kunjungan ini dengan Monas dan museum pusat kota.",
+      "Choose Gambir or Thamrin to combine this visit with Monas and the central museums."
+    ],
+    "image": "/images/nearby/lapangan-banteng.jpg",
+    "width": 947,
+    "height": 900,
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Lapangan_Banteng_%2813%29.jpg",
+    "source": "https://en.wikipedia.org/wiki/Lapangan_Banteng",
+    "coordinates": null
+  },
+  {
+    "slug": "bundaran-hi",
+    "name": [
+      "Monumen Selamat Datang",
+      "Welcome Monument at Bundaran HI"
+    ],
+    "area": "Menteng",
+    "type": "monument",
+    "address": "Bundaran Hotel Indonesia",
+    "story": [
+      "Sepasang figur melambaikan tangan di atas bundaran. Monumen ini menyambut tamu Asian Games 1962 dan masih menjadi penanda utama Thamrin.",
+      "Two figures wave above the roundabout. Built to welcome visitors for the 1962 Asian Games, the monument still anchors Thamrin."
+    ],
+    "plan": [
+      "Gunakan trotoar sekitar pintu MRT Bundaran HI untuk melihat monumen. Ikuti penyeberangan resmi saat berpindah sisi.",
+      "Use the pavement near the Bundaran HI MRT entrances for a view. Use official crossings when changing sides."
+    ],
+    "alt": [
+      "Monumen Selamat Datang di Bundaran HI",
+      "The Welcome Monument at the Hotel Indonesia Roundabout"
+    ],
+    "transport": [
+      "Turun di MRT Bundaran HI dan pilih akses trotoar di Jalan M.H. Thamrin. Lihat tugu dari luar bundaran.",
+      "Take the MRT to Bundaran HI and exit onto the Jalan M.H. Thamrin pavement. View the monument from outside the roundabout."
+    ],
+    "stay": [
+      "Pilih Menteng atau Cikini jika ingin memulai dari Taman Suropati dan menjelajah dengan berjalan kaki.",
+      "Stay in Menteng or Cikini if you want to start at Suropati Park and explore on foot."
+    ],
+    "image": "/images/nearby/bundaran-hi.jpg",
+    "width": 675,
+    "height": 900,
+    "photoSource": "https://id.wikipedia.org/wiki/Berkas:Monumen_Selamat_Datang_%28Maret_2025%29.jpg",
+    "source": "https://id.wikipedia.org/wiki/Monumen_Selamat_Datang",
+    "coordinates": null
+  },
+  {
+    "slug": "sarinah",
+    "name": [
+      "Sarinah",
+      "Sarinah Department Store"
+    ],
+    "area": "Menteng",
+    "type": "market",
+    "address": "Jalan M.H. Thamrin 11",
+    "story": [
+      "Sarinah merupakan bagian dari sejarah ritel modern Jakarta. Gedungnya mempertemukan belanja produk Indonesia dengan jejak arsitektur masa awal Thamrin.",
+      "Sarinah forms part of Jakarta’s modern retail history. The building pairs shopping for Indonesian products with architecture from Thamrin’s early years."
+    ],
+    "plan": [
+      "Lihat massa bangunan dari Thamrin, masuk untuk mencari produk lokal, lalu gunakan jeda ini sebelum melanjutkan ke Bundaran HI.",
+      "Look at the building from Thamrin, head inside to browse local products, then use the stop as a break before continuing to Bundaran HI."
+    ],
+    "alt": [
+      "Gedung Sarinah di Jalan Thamrin",
+      "Sarinah building on Jalan Thamrin"
+    ],
+    "transport": [
+      "Gunakan MRT Bundaran HI, lalu ikuti trotoar Thamrin ke arah Sarinah. Pintu gedung menghadap koridor belanja Thamrin.",
+      "Take the MRT to Bundaran HI, then follow the Thamrin pavement towards Sarinah. The building entrance faces the Thamrin shopping corridor."
+    ],
+    "stay": [
+      "Pilih Menteng atau Cikini jika ingin memulai dari Taman Suropati dan menjelajah dengan berjalan kaki.",
+      "Stay in Menteng or Cikini if you want to start at Suropati Park and explore on foot."
+    ],
+    "image": "/images/nearby/sarinah.jpg",
+    "width": 675,
+    "height": 900,
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Sarinah_Jakarta_%282022%29.jpg",
+    "source": "https://id.wikipedia.org/wiki/Sarinah",
+    "coordinates": null
+  },
+  {
+    "slug": "museum-tekstil",
+    "name": [
+      "Museum Tekstil Jakarta",
+      "Jakarta Textile Museum"
+    ],
+    "area": "Tanah Abang",
+    "type": "museum",
+    "address": "Jalan K.S. Tubun 2–4",
+    "story": [
+      "Koleksi kain membantu membedakan teknik batik, tenun dan ragam hias dari berbagai daerah Indonesia.",
+      "The cloth collection helps distinguish batik, weaving techniques and decorative traditions from across Indonesia."
+    ],
+    "plan": [
+      "Amati bangunan dari halaman, bandingkan dua kain dengan teknik berbeda, lalu tanyakan jadwal lokakarya jika ingin mencoba membatik.",
+      "Look at the building from the grounds, compare two textiles made by different techniques, and ask about workshop times if you want to try batik."
+    ],
+    "alt": [
+      "Gedung Museum Tekstil Jakarta",
+      "The Jakarta Textile Museum building"
+    ],
+    "transport": [
+      "Gunakan Stasiun Tanah Abang sebagai titik orientasi, lalu arahkan perjalanan terakhir ke pintu museum di K.S. Tubun.",
+      "Use Tanah Abang Station as an orientation point, then navigate the final leg to the museum entrance on K.S. Tubun."
+    ],
+    "stay": [
+      "Pilih Gambir atau Thamrin untuk menggabungkan kunjungan ini dengan Monas dan museum pusat kota.",
+      "Choose Gambir or Thamrin to combine this visit with Monas and the central museums."
+    ],
+    "image": "/images/nearby/museum-tekstil.jpg",
+    "width": 960,
+    "height": 540,
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Museum_Tekstil_9.jpg",
+    "source": "https://en.wikipedia.org/wiki/Textile_Museum_%28Jakarta%29",
+    "coordinates": null
+  },
+  {
+    "slug": "museum-sumpah-pemuda",
+    "name": [
+      "Museum Sumpah Pemuda",
+      "Youth Pledge Museum"
+    ],
+    "area": "Senen",
+    "type": "museum",
+    "address": "Jalan Kramat Raya 106",
+    "story": [
+      "Rumah di Kramat Raya ini terkait dengan Kongres Pemuda II pada 1928. Koleksi memperkenalkan organisasi pemuda dan gagasan satu tanah air, bangsa, dan bahasa.",
+      "This house on Kramat Raya is associated with the Second Youth Congress in 1928. Its collection introduces youth groups and the idea of one homeland, nation and language."
+    ],
+    "plan": [
+      "Kenali nomor 106 dari sisi trotoar, masuk untuk mengikuti urutan kongres, lalu bandingkan tokoh dan gagasannya dengan pameran Museum Kebangkitan Nasional.",
+      "Find number 106 from the pavement, follow the congress timeline inside, then compare its participants and ideas with the National Awakening Museum exhibits."
+    ],
+    "alt": [
+      "Museum Sumpah Pemuda di Kramat Raya",
+      "Youth Pledge Museum on Kramat Raya"
+    ],
+    "transport": [
+      "Dari Menteng, cari perjalanan TransJakarta menuju koridor Senen atau pesan kendaraan ke alamat museum. Gunakan penyeberangan resmi pada jalan utama.",
+      "From Menteng, look for a TransJakarta connection towards Senen or take a ride to the museum address. Use marked crossings on the main roads."
+    ],
+    "stay": [
+      "Pilih Gambir atau Thamrin untuk menggabungkan kunjungan ini dengan Monas dan museum pusat kota.",
+      "Choose Gambir or Thamrin to combine this visit with Monas and the central museums."
+    ],
+    "image": "/images/nearby/museum-sumpah-pemuda.jpg",
+    "width": 1100,
+    "height": 825,
+    "photoSource": "https://commons.wikimedia.org/wiki/File:MuseumSumpahPemuda.jpg",
+    "source": "https://en.wikipedia.org/wiki/Youth_Pledge_Museum",
+    "coordinates": null
+  },
+  {
+    "slug": "museum-taman-prasasti",
+    "name": [
+      "Museum Taman Prasasti",
+      "Taman Prasasti Museum"
+    ],
+    "area": "Gambir",
+    "type": "museum",
+    "address": "Jalan Tanah Abang I 1",
+    "story": [
+      "Bekas pemakaman Kebon Jahe Kober kini menjadi museum terbuka. Batu nisan, patung, dan prasasti memperlihatkan sejarah kota melalui nama dan tanggal.",
+      "The former Kebon Jahe Kober cemetery is now an open-air museum. Gravestones, sculptures and inscriptions tell the city’s history through names and dates."
+    ],
+    "plan": [
+      "Pilih jalur di antara barisan nisan, berhenti untuk membaca prasasti yang masih jelas, dan ambil foto dari jalur tanpa menginjak struktur makam.",
+      "Choose a path between the gravestones, stop to read legible inscriptions, and shoot from the paths without stepping on grave structures."
+    ],
+    "alt": [
+      "Nisan dan patung di Museum Taman Prasasti",
+      "Gravestones and statuary at Taman Prasasti Museum"
+    ],
+    "transport": [
+      "Dari Menteng, ambil kendaraan atau pilih halte TransJakarta di sisi Medan Merdeka yang sesuai dengan alamat. Lapangan Monas cukup luas untuk membuat sisi turun berpengaruh.",
+      "From Menteng, take a ride or select a TransJakarta stop on the side of Medan Merdeka closest to the address. Monas grounds are large enough for the drop-off side to matter."
+    ],
+    "stay": [
+      "Pilih Gambir atau Thamrin untuk menggabungkan kunjungan ini dengan Monas dan museum pusat kota.",
+      "Choose Gambir or Thamrin to combine this visit with Monas and the central museums."
+    ],
+    "image": "/images/nearby/museum-taman-prasasti.jpg",
+    "width": 960,
+    "height": 643,
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Tombstones_taman_prasasti.jpg",
+    "source": "https://id.wikipedia.org/wiki/Museum_Taman_Prasasti",
+    "coordinates": null
+  },
+  {
+    "slug": "museum-wayang",
+    "name": [
+      "Museum Wayang",
+      "Wayang Museum"
+    ],
+    "area": "Kota Tua",
+    "type": "museum",
+    "address": "Jalan Pintu Besar Utara 27",
+    "story": [
+      "Museum ini memperkenalkan bentuk wayang dari berbagai daerah, termasuk bentuk pipih untuk permainan bayangan dan jenis tiga dimensi.",
+      "The museum introduces puppetry from different regions, including flat puppets used in shadow theatre and three-dimensional forms."
+    ],
+    "plan": [
+      "Masuk dari sisi barat Lapangan Fatahillah, bandingkan wayang kulit dengan wayang golek, lalu baca bagaimana keduanya dimainkan.",
+      "Enter from the west side of Fatahillah Square, compare wayang kulit with wayang golek, then read about how the two forms are performed."
+    ],
+    "alt": [
+      "Gedung Museum Wayang di Kota Tua",
+      "Wayang Museum building in Kota Tua"
+    ],
+    "transport": [
+      "Naik KRL ke Stasiun Jakarta Kota, lalu berjalan dari Lapangan Stasiun menggunakan penyeberangan menuju alamat tujuan.",
+      "Take the KRL to Jakarta Kota Station and walk from the station square, using the marked crossings towards the listed address."
+    ],
+    "stay": [
+      "Pilih sekitar Jakarta Kota atau Glodok untuk mengunjungi beberapa museum Kota Tua dalam satu hari.",
+      "Stay around Jakarta Kota or Glodok to visit several Old Town museums in one day."
+    ],
+    "image": "/images/nearby/museum-wayang.jpg",
+    "width": 960,
+    "height": 720,
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Museum_Wayang%2C_Jakarta_%282025%29_-_img_01.jpg",
+    "source": "https://id.wikipedia.org/wiki/Museum_Wayang",
+    "coordinates": null
+  },
+  {
+    "slug": "museum-seni-rupa-dan-keramik",
+    "name": [
+      "Museum Seni Rupa dan Keramik",
+      "Fine Art and Ceramic Museum"
+    ],
+    "area": "Kota Tua",
+    "type": "museum",
+    "address": "Jalan Pos Kota 2",
+    "story": [
+      "Bekas gedung pengadilan di sisi timur Lapangan Fatahillah kini menampilkan seni rupa dan keramik. Serambi berkolom menjadi penanda bangunan.",
+      "The former courthouse on the east side of Fatahillah Square houses fine art and ceramics. Its columned porch makes the building easy to recognise."
+    ],
+    "plan": [
+      "Mulai dari serambi, pilih koleksi keramik atau lukisan terlebih dahulu, lalu bandingkan fasadnya dengan bekas balai kota di seberang lapangan.",
+      "Start at the portico, choose ceramics or paintings first, then compare its facade with the former town hall across the square."
+    ],
+    "alt": [
+      "Serambi Museum Seni Rupa dan Keramik",
+      "Portico of the Fine Art and Ceramic Museum"
+    ],
+    "transport": [
+      "Naik KRL ke Stasiun Jakarta Kota, lalu berjalan dari Lapangan Stasiun menggunakan penyeberangan menuju alamat tujuan.",
+      "Take the KRL to Jakarta Kota Station and walk from the station square, using the marked crossings towards the listed address."
+    ],
+    "stay": [
+      "Pilih sekitar Jakarta Kota atau Glodok untuk mengunjungi beberapa museum Kota Tua dalam satu hari.",
+      "Stay around Jakarta Kota or Glodok to visit several Old Town museums in one day."
+    ],
+    "image": "/images/nearby/museum-seni-rupa-dan-keramik.jpg",
+    "width": 960,
+    "height": 723,
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Batavia_Kota_Tua_-_Museum_of_Fine_Arts.jpg",
+    "source": "https://id.wikipedia.org/wiki/Museum_Seni_Rupa_dan_Keramik",
+    "coordinates": null
+  },
+  {
+    "slug": "museum-bank-indonesia",
+    "name": [
+      "Museum Bank Indonesia",
+      "Bank Indonesia Museum"
+    ],
+    "area": "Kota Tua",
+    "type": "museum",
+    "address": "Jalan Pintu Besar Utara 3",
+    "story": [
+      "Bekas gedung De Javasche Bank ini menyajikan sejarah uang dan perbankan Indonesia, mulai dari alat tukar hingga kebijakan bank sentral.",
+      "The former De Javasche Bank building presents Indonesian monetary and banking history, from means of exchange to central bank policy."
+    ],
+    "plan": [
+      "Lihat fasad dari Pintu Besar Utara, baca garis waktu uang di dalam, lalu lanjutkan ke Museum Bank Mandiri untuk membandingkan sejarah kelembagaan.",
+      "View the facade from Pintu Besar Utara, follow the timeline of money inside, then continue to the Bank Mandiri Museum to compare the institutional histories."
+    ],
+    "alt": [
+      "Gedung Museum Bank Indonesia di Kota Tua",
+      "Bank Indonesia Museum building in Kota Tua"
+    ],
+    "transport": [
+      "Naik KRL ke Stasiun Jakarta Kota, lalu berjalan dari Lapangan Stasiun menggunakan penyeberangan menuju alamat tujuan.",
+      "Take the KRL to Jakarta Kota Station and walk from the station square, using the marked crossings towards the listed address."
+    ],
+    "stay": [
+      "Pilih sekitar Jakarta Kota atau Glodok untuk mengunjungi beberapa museum Kota Tua dalam satu hari.",
+      "Stay around Jakarta Kota or Glodok to visit several Old Town museums in one day."
+    ],
+    "image": "/images/nearby/museum-bank-indonesia.jpg",
+    "width": 960,
+    "height": 720,
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Bank_Indonesia_Museum_-_Jakarta_%282025%29_-_img_01.jpg",
+    "source": "https://id.wikipedia.org/wiki/Museum_Bank_Indonesia",
+    "coordinates": null
+  },
+  {
+    "slug": "museum-bank-mandiri",
+    "name": [
+      "Museum Bank Mandiri",
+      "Bank Mandiri Museum"
+    ],
+    "area": "Kota Tua",
+    "type": "museum",
+    "address": "Jalan Lapangan Stasiun 1",
+    "story": [
+      "Gedung bekas Nederlandsche Handel-Maatschappij ini mempertahankan unsur ruang bank lama. Peralatan dan loket memperlihatkan kegiatan perbankan pada masa sebelumnya.",
+      "The former Nederlandsche Handel-Maatschappij building retains aspects of its old banking hall. Equipment and counters show how banking once worked."
+    ],
+    "plan": [
+      "Dekati dari Lapangan Stasiun, perhatikan ruang layanan dan loket, lalu bandingkan arsitekturnya dengan gedung Bank Indonesia di sebelahnya.",
+      "Approach from the station square, look at the banking hall and counters, then compare the architecture with the Bank Indonesia building next door."
+    ],
+    "alt": [
+      "Museum Bank Mandiri di dekat Stasiun Jakarta Kota",
+      "Bank Mandiri Museum near Jakarta Kota Station"
+    ],
+    "transport": [
+      "Naik KRL ke Stasiun Jakarta Kota, lalu berjalan dari Lapangan Stasiun menggunakan penyeberangan menuju alamat tujuan.",
+      "Take the KRL to Jakarta Kota Station and walk from the station square, using the marked crossings towards the listed address."
+    ],
+    "stay": [
+      "Pilih sekitar Jakarta Kota atau Glodok untuk mengunjungi beberapa museum Kota Tua dalam satu hari.",
+      "Stay around Jakarta Kota or Glodok to visit several Old Town museums in one day."
+    ],
+    "image": "/images/nearby/museum-bank-mandiri.jpg",
+    "width": 1100,
+    "height": 825,
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Museum_Mandiri.jpg",
+    "source": "https://id.wikipedia.org/wiki/Museum_Bank_Mandiri",
+    "coordinates": null
+  },
+  {
+    "slug": "pelabuhan-sunda-kelapa",
+    "name": [
+      "Pelabuhan Sunda Kelapa",
+      "Sunda Kelapa Harbour"
+    ],
+    "area": "Penjaringan",
+    "type": "harbour",
+    "address": "Jalan Maritim",
+    "story": [
+      "Pelabuhan lama Jakarta ini masih menjadi bagian dari jalur perdagangan antarpulau. Kapal kayu dan kegiatan bongkar muat memberi konteks pada koleksi Museum Bahari.",
+      "Jakarta’s old harbour is still part of inter-island trade. Wooden ships and cargo handling put the Maritime Museum’s collections into context."
+    ],
+    "plan": [
+      "Berhenti di akses pengunjung, lihat susunan kapal dari tepi yang diizinkan, dan sisakan ruang untuk kendaraan serta pekerja pelabuhan.",
+      "Stop at the visitor access point, view the line of ships from a permitted edge, and leave space for vehicles and port workers."
+    ],
+    "alt": [
+      "Kapal kayu di Pelabuhan Sunda Kelapa",
+      "Wooden ships in Sunda Kelapa Harbour"
+    ],
+    "transport": [
+      "Dari Stasiun Jakarta Kota, lanjutkan dengan kendaraan ke alamat tujuan di Penjaringan. Pilih titik turun sesuai pintu museum atau pelabuhan.",
+      "From Jakarta Kota Station, take a ride to the listed address in Penjaringan. Choose the drop-off for the museum or harbour entrance."
+    ],
+    "stay": [
+      "Pilih sekitar Jakarta Kota atau Glodok untuk mengunjungi beberapa museum Kota Tua dalam satu hari.",
+      "Stay around Jakarta Kota or Glodok to visit several Old Town museums in one day."
+    ],
+    "image": "/images/nearby/pelabuhan-sunda-kelapa.jpg",
+    "width": 1100,
+    "height": 734,
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Pinisi_Sunda_Kelapa.jpg",
+    "source": "https://id.wikipedia.org/wiki/Pelabuhan_Sunda_Kelapa",
+    "coordinates": null
+  },
+  {
+    "slug": "masjid-cut-meutia",
+    "name": [
+      "Masjid Cut Meutia",
+      "Cut Meutia Mosque"
+    ],
+    "area": "Menteng",
+    "type": "worship",
+    "address": "Jalan Taman Cut Mutiah 1",
+    "story": [
+      "Bangunan yang pernah digunakan sebagai kantor perusahaan kolonial ini kemudian menjadi masjid. Bentuk luarnya masih memperlihatkan asal-usul bangunan sipil.",
+      "A former colonial company office was adapted into a mosque. The exterior still shows the building’s origins as a civic building."
+    ],
+    "plan": [
+      "Lihat sudut bangunan dari kawasan Gondangdia, perhatikan deret jendela, lalu tanyakan kepada pengurus bila ingin masuk.",
+      "View the building’s corner from the Gondangdia area, notice the row of windows, and ask the caretakers if you wish to enter."
+    ],
+    "alt": [
+      "Bangunan Masjid Cut Meutia di Menteng",
+      "The Cut Meutia Mosque building in Menteng"
+    ],
+    "transport": [
+      "Dari Stasiun Gondangdia, lanjutkan dengan berjalan kaki menuju Jalan Taman Cut Mutiah, lalu akses kompleks dari gerbang yang dibuka.",
+      "From Gondangdia Station, walk towards Jalan Taman Cut Mutiah and use the open entrance to the mosque compound."
+    ],
+    "stay": [
+      "Pilih Menteng atau Cikini jika ingin memulai dari Taman Suropati dan menjelajah dengan berjalan kaki.",
+      "Stay in Menteng or Cikini if you want to start at Suropati Park and explore on foot."
+    ],
+    "image": "/images/nearby/masjid-cut-meutia.jpg",
+    "width": 900,
+    "height": 900,
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Cut_Mutia_Masjid_Jakarta.jpg",
+    "source": "https://id.wikipedia.org/wiki/Masjid_Cut_Meutia",
+    "coordinates": null
+  },
+  {
+    "slug": "vihara-dharma-bhakti",
+    "name": [
+      "Vihara Dharma Bhakti",
+      "Dharma Bhakti Temple"
+    ],
+    "area": "Glodok",
+    "type": "worship",
+    "address": "Jalan Kemenangan III",
+    "story": [
+      "Vihara di kawasan Petak Sembilan ini merupakan bagian penting dari sejarah komunitas Tionghoa Jakarta dan masih menjadi tempat ibadah.",
+      "This temple in the Petak Sembilan neighbourhood is part of the history of Jakarta’s Chinese community and remains a place of worship."
+    ],
+    "plan": [
+      "Dekati lewat Kemenangan III, lihat halaman dan atap, lalu beri ruang bagi umat yang membawa dupa atau persembahan.",
+      "Approach along Kemenangan III, look at the courtyard and roofline, and leave space for worshippers carrying incense or offerings."
+    ],
+    "alt": [
+      "Kompleks Vihara Dharma Bhakti di Glodok",
+      "The Dharma Bhakti Temple complex in Glodok"
+    ],
+    "transport": [
+      "Masuk kawasan dari koridor Pancoran Glodok lalu lanjutkan dengan berjalan kaki ke Jalan Kemenangan III.",
+      "Approach from the Pancoran Glodok corridor and continue on foot to Jalan Kemenangan III."
+    ],
+    "stay": [
+      "Pilih sekitar Jakarta Kota atau Glodok untuk mengunjungi beberapa museum Kota Tua dalam satu hari.",
+      "Stay around Jakarta Kota or Glodok to visit several Old Town museums in one day."
+    ],
+    "image": "/images/nearby/vihara-dharma-bhakti.jpg",
+    "width": 1100,
+    "height": 663,
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Klenteng_Jin_De_Yuan%2C_Glodok%2C_Jakarta.jpg",
+    "source": "https://id.wikipedia.org/wiki/Vihara_Dharma_Bhakti",
+    "coordinates": null
+  },
+  {
+    "slug": "stadion-utama-gelora-bung-karno",
+    "name": [
+      "Stadion Utama Gelora Bung Karno",
+      "Gelora Bung Karno Main Stadium"
+    ],
+    "area": "Senayan",
+    "type": "monument",
+    "address": "Kompleks Gelora Bung Karno",
+    "story": [
+      "Stadion utama dibangun untuk Asian Games 1962. Atap melingkar yang menggantung menjadi ciri kuat arsitekturnya.",
+      "The main stadium was built for the 1962 Asian Games. Its suspended ring roof is the defining feature of its architecture."
+    ],
+    "plan": [
+      "Masuk ke kompleks dari sisi Senayan, ikuti jalur luar stadion yang dibuka, lalu lihat profil atap dari area yang memberi jarak cukup.",
+      "Enter the complex from the Senayan side, follow the open outer paths, then find a spot far enough back to see the stadium’s roofline."
+    ],
+    "alt": [
+      "Stadion Utama Gelora Bung Karno",
+      "Gelora Bung Karno Main Stadium"
+    ],
+    "transport": [
+      "Gunakan MRT ke Senayan atau Istora Mandiri, lalu pilih akses kompleks yang ditetapkan untuk acara atau kunjungan Anda.",
+      "Take the MRT to Senayan or Istora Mandiri, then use the complex entrance designated for your event or visit."
+    ],
+    "stay": [
+      "Pilih area dekat koridor transportasi Jakarta Selatan yang akan Anda gunakan kembali sesudah berkunjung.",
+      "Stay near the South Jakarta transport corridor you will use again after the visit."
+    ],
+    "image": "/images/nearby/stadion-utama-gelora-bung-karno.jpg",
+    "width": 1100,
+    "height": 415,
+    "photoSource": "https://commons.wikimedia.org/wiki/File:GBK_-2.jpg",
+    "source": "https://en.wikipedia.org/wiki/Gelora_Bung_Karno_Main_Stadium",
+    "coordinates": null
+  },
+  {
+    "slug": "tebet-eco-park",
+    "name": [
+      "Tebet Eco Park",
+      "Tebet Eco Park"
+    ],
+    "area": "Tebet",
+    "type": "park",
+    "address": "Jalan Tebet Barat Raya",
+    "story": [
+      "Bagian utara dan selatan taman terhubung oleh jembatan berkelok. Kunjungan menggabungkan jalur hijau dan pandangan dari atas.",
+      "A winding bridge links the northern and southern parts of the park. A visit combines green paths with views from the elevated crossing."
+    ],
+    "plan": [
+      "Pilih pintu sesuai titik turun, ikuti jalur taman menuju jembatan, lalu lanjutkan ke bagian seberang sebelum kembali ke pintu yang sesuai arah pulang.",
+      "Choose the gate for your drop-off point, follow the path to the bridge, and explore the opposite side before returning to the gate that suits your onward trip."
+    ],
+    "alt": [
+      "Pemandangan saluran air dan taman di Tebet Eco Park",
+      "Water channel and greenery at Tebet Eco Park"
+    ],
+    "transport": [
+      "Pengelola mencantumkan Stasiun Cawang untuk KRL. Dari stasiun, lanjutkan menuju pintu utara atau selatan sesuai rute peta.",
+      "The park lists Cawang Station for KRL access. From the station, continue to the north or south gate according to your route."
+    ],
+    "stay": [
+      "Pilih area dekat koridor transportasi Jakarta Selatan yang akan Anda gunakan kembali sesudah berkunjung.",
+      "Stay near the South Jakarta transport corridor you will use again after the visit."
+    ],
+    "image": "/images/nearby/tebet-eco-park.jpg",
+    "width": 675,
+    "height": 900,
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Tebet_Eco_Park%2C_Jakarta_%284%29.jpg",
+    "source": "https://en.wikipedia.org/wiki/Tebet_Eco_Park",
+    "coordinates": null
+  },
+  {
+    "slug": "museum-satria-mandala",
+    "name": [
+      "Museum Satria Mandala",
+      "Satria Mandala Museum"
+    ],
+    "area": "Mampang Prapatan",
+    "type": "museum",
+    "address": "Jalan Gatot Subroto 14",
+    "story": [
+      "Museum sejarah militer ini memakai bekas Wisma Yaso. Kendaraan dan koleksi pamerannya membantu mengaitkan peristiwa dengan perlengkapan dari beberapa masa.",
+      "This military history museum occupies the former Wisma Yaso. Its vehicles and displays connect historical events with equipment from several periods."
+    ],
+    "plan": [
+      "Mulai dengan kendaraan yang dipamerkan di luar, lalu masuk untuk membaca kronologi sebelum kembali ke pelataran.",
+      "Start with the vehicles displayed outside, then go indoors to follow the chronology before returning to the forecourt."
+    ],
+    "alt": [
+      "Kompleks Museum Satria Mandala",
+      "Satria Mandala Museum complex"
+    ],
+    "transport": [
+      "Pilih titik turun pada sisi Gatot Subroto yang sama dengan museum. Jika turun di seberang, gunakan fasilitas penyeberangan resmi.",
+      "Choose a drop-off on the museum side of Gatot Subroto. Use a designated crossing if you arrive on the opposite side."
+    ],
+    "stay": [
+      "Pilih area dekat koridor transportasi Jakarta Selatan yang akan Anda gunakan kembali sesudah berkunjung.",
+      "Stay near the South Jakarta transport corridor you will use again after the visit."
+    ],
+    "image": "/images/nearby/museum-satria-mandala.jpg",
+    "width": 960,
+    "height": 381,
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Satriamandala_Museum_main_building.jpg",
+    "source": "https://id.wikipedia.org/wiki/Museum_Satria_Mandala",
+    "coordinates": null
+  }
+]

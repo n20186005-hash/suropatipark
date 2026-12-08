@@ -9,11 +9,13 @@ interface Props {
   title: string;
   description: string;
   lang?: "id" | "en";
+  alternate?: string;
+  image?: string;
 }
 
-const { title, description, lang = "id" } = Astro.props;
+const { title, description, lang = "id", alternate, image = "/images/taman-suropati-canopy.jpg" } = Astro.props;
 const canonical = Astro.site ? new URL(Astro.url.pathname, Astro.site).href : undefined;
-const socialImage = Astro.site ? new URL("/images/taman-suropati-canopy.jpg", Astro.site).href : undefined;
+const socialImage = Astro.site ? new URL(image, Astro.site).href : undefined;
 const isEnglish = lang === "en";
 const cookiePath = isEnglish ? "/en/cookies" : "/pengaturan-cookie";
 
@@ -28,7 +30,7 @@ const alternatePathMap: Record<string, string> = {
   "/syarat-layanan": "/en/terms",
   "/en/terms": "/syarat-layanan"
 };
-const alternatePath = alternatePathMap[Astro.url.pathname === "/en/" ? "/en/" : Astro.url.pathname.replace(/\/$/, "") || "/"];
+const alternatePath = alternate ?? alternatePathMap[Astro.url.pathname === "/en/" ? "/en/" : Astro.url.pathname.replace(/\/$/, "") || "/"];
 const absolute = (path: string) => (Astro.site ? new URL(path, Astro.site).href : path);
 const alternateHref = alternatePath ? absolute(alternatePath) : undefined;
 const ogLocale = isEnglish ? "en_US" : "id_ID";
