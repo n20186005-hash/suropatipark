@@ -1,3 +1,4 @@
+import ratings from "./nearby-ratings.json";
 import records from "./nearby-places.json";
 import facts from "./nearby-facts.json";
 
@@ -12,9 +13,26 @@ export const local = (value: readonly string[], lang: Locale) => value[lang === 
 export const guidePath = (lang: Locale, slug = "") =>
   (lang === "en" ? "/en/nearby/" : "/sekitar/") + (slug ? slug + "/" : "");
 export const mapQuery = (place: Place) => [place.name[0], place.address, place.area, "Jakarta"].join(", ");
-export const mapLink = (place: Place) => "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(mapQuery(place));
-export const directions = (place: Place) => "https://www.google.com/maps/dir/?api=1&origin=" +
-  encodeURIComponent("Taman Suropati, Menteng, Jakarta") + "&destination=" + encodeURIComponent(mapQuery(place));
+type MapsRating = { score: number; count: number; observed: string; placeId: string };
+const ratingsBySlug: Partial<Record<string, MapsRating>> = ratings;
+export const mapRating = (place: Place) => ratingsBySlug[place.slug];
+
+export function mapLink(place: Place) {
+  const rating = mapRating(place);
+  const query = new URLSearchParams({api: "1", query: mapQuery(place)});
+  if (rating) query.set("query_place_id", rating.placeId);
+  return "https://www.google.com/maps/search/?" + query;
+}
+
+export function directions(place: Place) {
+  const rating = mapRating(place);
+  const query = new URLSearchParams({
+    api: "1", origin: "Taman Suropati, Menteng, Jakarta", destination: mapQuery(place),
+  });
+  if (rating) query.set("destination_place_id", rating.placeId);
+  return "https://www.google.com/maps/dir/?" + query;
+}
+
 export const visitFacts = (place: Place) => factsBySlug[place.slug];
 export const otherLanguage = (lang: Locale): Locale => lang === "en" ? "id" : "en";
 

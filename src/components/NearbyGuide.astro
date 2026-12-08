@@ -5,7 +5,7 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 import NearbyHeader from "./NearbyHeader.astro";
 import NearbyFooter from "./NearbyFooter.astro";
 import {
-  directions, guidePath, local, mapLink, otherLanguage, related, types, visitFacts,
+  directions, guidePath, local, mapLink, mapRating, otherLanguage, related, types, visitFacts,
   type Locale, type Place,
 } from "../data/nearby";
 
@@ -20,6 +20,11 @@ const alt = local(place.alt, lang);
 const facts = visitFacts(place);
 const category = local(types[place.type], lang);
 const map = mapLink(place);
+const rating = mapRating(place);
+const locale = en ? "en-US" : "id-ID";
+const ratingText = rating && new Intl.NumberFormat(locale, { minimumFractionDigits: 1, maximumFractionDigits: 1 }).format(rating.score);
+const reviewCount = rating && new Intl.NumberFormat(locale).format(rating.count);
+const ratingDate = rating && new Intl.DateTimeFormat(locale, {dateStyle: "long", timeZone: "UTC"}).format(new Date(rating.observed + "T00:00:00Z"));
 const pair = guidePath(otherLanguage(lang), place.slug);
 const address = place.address + ", " + place.area + ", Jakarta";
 const nearby = related(place);
@@ -67,7 +72,7 @@ const schema = {
         <p class="hero-lede">{description}</p>
         <div class="hero-actions">
           <a class="button button--solid" href={map}>{en ? `Map of ${name}` : `Peta ${name}`} ↗</a>
-          <a class="button button--ghost" href="#reviews">{en ? "Visitor reviews" : "Ulasan pengunjung"}</a>
+          <a class="button button--ghost" href="#reviews">{rating ? `${ratingText}/5 · ${reviewCount} ${en ? "reviews" : "ulasan"}` : en ? "Visitor reviews" : "Ulasan pengunjung"}</a>
         </div>
         <dl class="hero-facts">
           <div><dt>{en ? "Area" : "Kawasan"}</dt><dd>{place.area}</dd></div>
@@ -141,6 +146,7 @@ const schema = {
       </section>
       <section id="reviews">
         <h2>{en ? "Visitor reviews" : "Ulasan pengunjung"}</h2>
+        {rating && <p><strong>{ratingText}/5 · {reviewCount} {en ? "reviews" : "ulasan"}</strong> · <a href={map}>Google Maps</a> · {en ? "Checked" : "Diperiksa"} <time datetime={rating.observed}>{ratingDate}</time></p>}
         <p>{en ? "See recent visitor photos, ratings and comments on the listing for this place." : "Lihat foto terbaru, penilaian dan komentar pengunjung pada entri tempat ini."}</p>
         <a class="button button--ghost" href={map}>{en ? `Reviews of ${name}` : `Ulasan ${name}`} ↗</a>
       </section>

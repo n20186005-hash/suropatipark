@@ -1,0 +1,182 @@
+{
+  "taman-menteng": {
+    "score": 4.5,
+    "count": 21455,
+    "observed": "2026-12-08",
+    "placeId": "ChIJKeQOsCL0aS4RLuH7DlpcjaI"
+  },
+  "taman-situ-lembang": {
+    "score": 4.6,
+    "count": 6991,
+    "observed": "2026-12-08",
+    "placeId": "ChIJdXBB9n4QFAURQs2buyfwl98"
+  },
+  "museum-perumusan-naskah-proklamasi": {
+    "score": 4.7,
+    "count": 1189,
+    "observed": "2026-12-08",
+    "placeId": "ChIJh8f9aBf0aS4R3JwFlUwh36k"
+  },
+  "museum-joang-45": {
+    "score": 4.6,
+    "count": 1925,
+    "observed": "2026-12-08",
+    "placeId": "ChIJ8QYl5Dn0aS4R3bklPdjUR1s"
+  },
+  "museum-ahmad-yani": {
+    "score": 4.8,
+    "count": 1101,
+    "observed": "2026-12-08",
+    "placeId": "ChIJy-xVNxL0aS4RLOIwB3AvjFs"
+  },
+  "museum-ah-nasution": {
+    "score": 4.8,
+    "count": 1290,
+    "observed": "2026-12-08",
+    "placeId": "ChIJ82PiXjz0aS4RUs9OgwuWwF8"
+  },
+  "masjid-sunda-kelapa": {
+    "score": 4.8,
+    "count": 15329,
+    "observed": "2026-12-08",
+    "placeId": "ChIJTyrBJBf0aS4RNnuboswlJSI"
+  },
+  "gereja-immanuel": {
+    "score": 4.8,
+    "count": 1239,
+    "observed": "2026-12-08",
+    "placeId": "ChIJMQ7A0DL0aS4RcwanCHBfXeY"
+  },
+  "katedral-jakarta": {
+    "score": 4.8,
+    "count": 15683,
+    "observed": "2026-12-08",
+    "placeId": "ChIJrSFu-M71aS4RefySRqf97AM"
+  },
+  "monas": {
+    "score": 4.6,
+    "count": 122821,
+    "observed": "2026-12-08",
+    "placeId": "ChIJLbFk59L1aS4RyLzp4OHWKj0"
+  },
+  "galeri-nasional": {
+    "score": 4.7,
+    "count": 10979,
+    "observed": "2026-12-08",
+    "placeId": "ChIJpZUM-zL0aS4RqDE5R5aunFo"
+  },
+  "museum-nasional": {
+    "score": 4.7,
+    "count": 21225,
+    "observed": "2026-12-08",
+    "placeId": "ChIJi_JxtdT1aS4R7Vhgb1ZBFaQ"
+  },
+  "gedung-kesenian-jakarta": {
+    "score": 4.6,
+    "count": 3281,
+    "observed": "2026-12-08",
+    "placeId": "ChIJ-5ZXU8_1aS4R3I7RNbaCiJw"
+  },
+  "lapangan-banteng": {
+    "score": 4.7,
+    "count": 30927,
+    "observed": "2026-12-08",
+    "placeId": "ChIJA88y_8v1aS4RbfwYWObt98A"
+  },
+  "bundaran-hi": {
+    "score": 4.7,
+    "count": 8662,
+    "observed": "2026-12-08",
+    "placeId": "ChIJB1Svq5_2aS4RmQyBLA0cPSQ"
+  },
+  "sarinah": {
+    "score": 4.7,
+    "count": 13148,
+    "observed": "2026-12-08",
+    "placeId": "ChIJLcTG4SX0aS4R9zcuO5aOrDw"
+  },
+  "museum-tekstil": {
+    "score": 4.5,
+    "count": 3259,
+    "observed": "2026-12-08",
+    "placeId": "ChIJXVigIpv2aS4REJto8lZlJ9w"
+  },
+  "museum-sumpah-pemuda": {
+    "score": 4.7,
+    "count": 1348,
+    "observed": "2026-12-08",
+    "placeId": "ChIJKa5-SUj0aS4RZTyvePINiW8"
+  },
+  "museum-taman-prasasti": {
+    "score": 4.6,
+    "count": 2013,
+    "observed": "2026-12-08",
+    "placeId": "ChIJme1W2dX1aS4Rl6KryVgIl5A"
+  },
+  "museum-wayang": {
+    "score": 4.5,
+    "count": 5258,
+    "observed": "2026-12-08",
+    "placeId": "ChIJ_1nySP8dai4RU7hd4de_tv4"
+  },
+  "museum-seni-rupa-dan-keramik": {
+    "score": 4.5,
+    "count": 3969,
+    "observed": "2026-12-08",
+    "placeId": "ChIJLSSPQv8dai4Ra0pPbm8wvj4"
+  },
+  "museum-bank-indonesia": {
+    "score": 4.7,
+    "count": 11675,
+    "observed": "2026-12-08",
+    "placeId": "ChIJDzlr6wH2aS4Ro2gBJGt31G0"
+  },
+  "museum-bank-mandiri": {
+    "score": 4.7,
+    "count": 2972,
+    "observed": "2026-12-08",
+    "placeId": "ChIJm357kAH2aS4RZKnZvSzatQg"
+  },
+  "masjid-cut-meutia": {
+    "score": 4.8,
+    "count": 12249,
+    "observed": "2026-12-08",
+    "placeId": "ChIJg5ZJQjr0aS4RF0iMpNGjix8"
+  },
+  "vihara-dharma-bhakti": {
+    "score": 4.7,
+    "count": 2722,
+    "observed": "2026-12-08",
+    "placeId": "ChIJ5ylWYwb2aS4RtfK4a4Nh69g"
+  },
+  "stadion-utama-gelora-bung-karno": {
+    "score": 4.8,
+    "count": 60705,
+    "observed": "2026-12-08",
+    "placeId": "ChIJAZ8HME3xaS4RbSb_HzTydC4"
+  },
+  "tebet-eco-park": {
+    "score": 4.7,
+    "count": 27925,
+    "observed": "2026-12-08",
+    "placeId": "ChIJ1Ugkkm3zaS4RXLLyfr1tc4M"
+  },
+  "museum-satria-mandala": {
+    "score": 4.6,
+    "count": 8827,
+    "observed": "2026-12-08",
+    "placeId": "ChIJn0sJbeLzaS4RchXzO2jvnHI"
+  },
+  "museum-mh-thamrin": {
+    "score": 4.6,
+    "count": 972,
+    "observed": "2026-12-08",
+    "placeId": "ChIJ-2tCoUH0aS4R0EY9MgIeCyg"
+  },
+  "planetarium-jakarta": {
+    "score": 4.1,
+    "count": 392,
+    "observed": "2026-12-08",
+    "placeId": "ChIJkcyPAgD1aS4RF_GPPDso_2Y"
+  }
+}
