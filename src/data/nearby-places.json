@@ -1165,5 +1165,77 @@
     "photoSource": "https://commons.wikimedia.org/wiki/File:Satriamandala_Museum_main_building.jpg",
     "source": "https://id.wikipedia.org/wiki/Museum_Satria_Mandala",
     "coordinates": null
+  },
+  {
+    "slug": "museum-mh-thamrin",
+    "name": [
+      "Museum M.H. Thamrin",
+      "M.H. Thamrin Museum"
+    ],
+    "area": "Senen",
+    "address": "Jalan Kenari II No. 15",
+    "story": [
+      "Mohammad Hoesni Thamrin membeli gedung ini pada 1927 untuk kegiatan organisasi. Museum memadukan foto, diorama, dan benda kenangan untuk menelusuri perannya dalam politik Jakarta dan gerakan kebangsaan.",
+      "Mohammad Hoesni Thamrin bought the building in 1927 for civic organisations to use. Photographs, dioramas and memorabilia trace his role in Jakarta politics and the nationalist movement."
+    ],
+    "plan": [
+      "Di halaman, lihat patung Thamrin dan susunan serambi di belakangnya. Di dalam, bandingkan foto dan diorama untuk melihat bagaimana kegiatan organisasi berpindah dari ruang pertemuan ke ruang politik. Padukan kunjungan ini dengan Museum Sumpah Pemuda di Kramat Raya.",
+      "In the courtyard, look at Thamrin’s statue and the veranda behind it. Inside, compare photographs and dioramas to see how civic organising moved from meeting rooms into politics. Pair the visit with the Youth Pledge Museum on Kramat Raya."
+    ],
+    "alt": [
+      "Patung M.H. Thamrin di halaman depan museum",
+      "M.H. Thamrin statue in the museum courtyard"
+    ],
+    "transport": [
+      "Dari halte TransJakarta Salemba UI, arahkan peta ke Jalan Kenari II No. 15. Pintu masuk museum berada di jalan lingkungan dekat Pasar Kenari.",
+      "From the Salemba UI TransJakarta stop, navigate to Jalan Kenari II No. 15. The museum entrance is on a local street near Pasar Kenari."
+    ],
+    "source": "https://mitramuseumjakarta.id/mh-thamrin",
+    "photoSource": "https://mitramuseumjakarta.id/img/mh-thamrin/sliders/1.png",
+    "type": "museum",
+    "stay": [
+      "Pilih Cikini atau Senen untuk menggabungkan kunjungan dengan museum di Kramat.",
+      "Stay in Cikini or Senen to pair the visit with the museums around Kramat."
+    ],
+    "image": "/images/nearby/museum-mh-thamrin.jpg",
+    "width": 1000,
+    "height": 563,
+    "coordinates": null
+  },
+  {
+    "slug": "planetarium-jakarta",
+    "name": [
+      "Planetarium Jakarta",
+      "Jakarta Planetarium"
+    ],
+    "area": "Cikini",
+    "address": "Taman Ismail Marzuki, Jalan Cikini Raya No. 73",
+    "story": [
+      "Planetarium Jakarta dibangun sebagai bagian dari pengembangan pendidikan astronomi. Teater kubahnya dibuka kembali pada Desember 2025 dengan visualisasi digital yang menampilkan langit dan fenomena antariksa.",
+      "Jakarta Planetarium was built to develop public astronomy education. Its dome theatre reopened in December 2025 with digital visualisations of the night sky and astronomical phenomena."
+    ],
+    "plan": [
+      "Pilih sesi Teater Bintang sebelum berangkat. Dari plaza TIM, ikuti arah menuju kubah dan sisakan waktu untuk antre serta masuk. Setelah pertunjukan, luangkan waktu untuk membahas apa yang terlihat di kubah sebelum melanjutkan ke plaza atau galeri TIM.",
+      "Choose a Star Theatre session before setting out. From the TIM plaza, follow the signs to the dome and allow time for the queue and admission. After the show, take a moment to compare what you saw before continuing to the TIM plaza or galleries."
+    ],
+    "alt": [
+      "Kursi dan layar kubah di Teater Bintang Planetarium Jakarta",
+      "Seating and dome screen inside Jakarta Planetarium’s Star Theatre"
+    ],
+    "transport": [
+      "Dari Stasiun Cikini, lanjutkan ke Jalan Cikini Raya dan masuk ke kompleks TIM. Tujuan di dalam kompleks adalah Teater Bintang.",
+      "From Cikini Station, continue along Cikini Raya into the TIM complex. Look for the Star Theatre inside the complex."
+    ],
+    "source": "https://smartcity.jakarta.go.id/id/blog/planetarium-jakarta-panduan-tiket-dan-jadwal-tayang/",
+    "photoSource": "https://smartcity.jakarta.go.id/uploads/artikel-cover-image/142a1bdc-2346-4925-a52d-aed52565337a/DSC07524_1_1_optimized_400.jpe",
+    "type": "arts",
+    "stay": [
+      "Pilih Cikini atau Senen untuk menggabungkan kunjungan dengan museum di Kramat.",
+      "Stay in Cikini or Senen to pair the visit with the museums around Kramat."
+    ],
+    "image": "/images/nearby/planetarium-jakarta.jpg",
+    "width": 1000,
+    "height": 667,
+    "coordinates": null
   }
 ]

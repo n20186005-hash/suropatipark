@@ -25,14 +25,18 @@
     ]
   },
   "museum-sumpah-pemuda": {
-    "source": "https://iha.kemenbud.go.id/portfolio/museum-sumpah-pemuda/",
+    "source": "https://muspada.kemenbud.go.id/kunjungan-tiket/",
     "manager": [
       "Indonesian Heritage Agency, Kementerian Kebudayaan",
       "Indonesian Heritage Agency, Ministry of Culture"
     ],
     "hours": [
-      "Selasa–Minggu, 08.00–16.00 WIB",
-      "Tuesday–Sunday, 08:00–16:00 WIB"
+      "Selasa–Kamis dan Sabtu–Minggu 08.00–16.00, Jumat 08.00–16.30 WIB. Tutup Senin dan hari libur besar.",
+      "Tuesday–Thursday and Saturday–Sunday 08:00–16:00, Friday 08:00–16:30 WIB. Closed Mondays and major holidays."
+    ],
+    "fee": [
+      "Dewasa Rp5.000, anak 3–12 tahun Rp3.000, wisatawan asing Rp25.000.",
+      "Adults Rp5,000, children aged 3–12 Rp3,000, international visitors Rp25,000."
     ]
   },
   "museum-kebangkitan-nasional": {
@@ -256,6 +260,32 @@
     "hours": [
       "Akses ruang pertunjukan mengikuti jadwal acara.",
       "The auditorium opens for scheduled events."
+    ]
+  },
+  "museum-mh-thamrin": {
+    "source": "https://mitramuseumjakarta.id/mh-thamrin",
+    "manager": [
+      "Dinas Kebudayaan DKI Jakarta",
+      "Jakarta Cultural Department"
+    ],
+    "hours": [
+      "Selasa–Minggu, 09.00–16.00 WIB menurut laman museum.",
+      "Tuesday–Sunday, 09:00–16:00 WIB, as listed by the museum."
+    ],
+    "fee": [
+      "Lihat tarif retribusi terbaru pada loket museum.",
+      "Check the current admission tariff at the museum ticket desk."
+    ]
+  },
+  "planetarium-jakarta": {
+    "source": "https://smartcity.jakarta.go.id/id/blog/planetarium-jakarta-panduan-tiket-dan-jadwal-tayang/",
+    "hours": [
+      "Akses Teater Bintang mengikuti sesi pertunjukan pada tanggal kunjungan.",
+      "Star Theatre access follows the show sessions for your visit date."
+    ],
+    "fee": [
+      "Pilih sesi dan lihat tarif serta kanal pemesanan yang ditautkan oleh Jakarta Smart City.",
+      "Choose a session and check the prices and booking channels linked by Jakarta Smart City."
     ]
   }
 }

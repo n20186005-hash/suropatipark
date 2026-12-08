@@ -137,6 +137,7 @@ const schema = {
         <h2>{en ? "Continue exploring" : "Lanjutkan menjelajah"}</h2>
         <ul>{nearby.map(candidate => <li><a href={guidePath(lang, candidate.slug)}>{local(candidate.name, lang)}</a></li>)}</ul>
         <p><a href={guidePath(lang)}>{en ? "All nearby places" : "Semua tempat sekitar"} →</a></p>
+        {["taman-ismail-marzuki", "museum-sumpah-pemuda", "museum-mh-thamrin", "planetarium-jakarta"].includes(place.slug) && <p><a class="button button--ghost" href={guidePath(lang, "cikini-kramat-senen")}>{en ? "Cikini to Senen half-day route" : "Rute setengah hari Cikini ke Senen"} →</a></p>}
         <p><a href={place.source}>{en ? "Background and location reference" : "Rujukan sejarah dan lokasi"} ↗</a></p>
       </section>
     </div>

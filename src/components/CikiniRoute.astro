@@ -1,0 +1,46 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import NearbyHeader from "./NearbyHeader.astro";
+import NearbyFooter from "./NearbyFooter.astro";
+import { guidePath, local, mapLink, otherLanguage, places, type Locale } from "../data/nearby";
+const {lang} = Astro.props as {lang: Locale};
+const en = lang === "en";
+const slug = "cikini-kramat-senen";
+const title = en ? "Cikini to Senen: A Half-day Jakarta Museum Route" : "Cikini ke Senen: Rute Museum Setengah Hari di Jakarta";
+const description = en ? "Follow a four-hour cultural route from Cikini through Kramat Raya to Senen, with museum stops, transport options and time for a break." : "Ikuti rute budaya empat jam dari Cikini melalui Kramat Raya ke Senen, dengan pilihan angkutan, kunjungan museum dan waktu istirahat.";
+const stops = [
+  ["09.00", "taman-ismail-marzuki", "Mulai dari Stasiun Cikini. Di kompleks seni, pilih satu pameran sesuai agenda atau lihat plaza dan arsitekturnya sebelum melanjutkan.", "Start at Cikini Station. At the arts centre, pick one exhibition from the programme or see the plaza and architecture before moving on."],
+  ["10.15", "museum-sumpah-pemuda", "Beralih ke Kramat Raya 106. Gunakan halte Pal Putih atau pesan kendaraan dari Cikini. Di museum, ikuti urutan Kongres Pemuda II dan cari kaitannya dengan lagu Indonesia Raya.", "Head to Kramat Raya 106. Use the Pal Putih stop or take a ride from Cikini. Inside, follow the Second Youth Congress timeline and look for its connection to the song Indonesia Raya."],
+  ["11.30", "museum-mh-thamrin", "Lanjutkan ke Jalan Kenari II No. 15, Senen. Lihat patung Thamrin dari halaman, lalu bandingkan foto dan diorama dengan cerita organisasi pemuda yang baru dilihat di Kramat. Sisakan waktu hingga sekitar pukul 13.00 untuk makan siang atau perjalanan pulang.", "Continue to Jalan Kenari II No. 15, Senen. See Thamrin’s statue from the courtyard, then compare the photographs and dioramas with the youth movements you just explored in Kramat. Leave time until about 13:00 for lunch or the trip back."],
+].map(([time, stop, idText, enText]) => ({time, place: places.find(place => place.slug === stop)!, text: en ? enText : idText}));
+---
+<BaseLayout {title} {description} {lang} alternate={guidePath(otherLanguage(lang), slug)} image={stops[0].place.image}>
+  <NearbyHeader {lang} {slug} />
+  <main id="guide-main">
+    <section class="policy-hero">
+      <p class="eyebrow eyebrow--clay">CIKINI → KRAMAT → SENEN</p>
+      <h1>{title}</h1><p>{description}</p>
+      <p>{en ? "Plan this outing for Tuesday–Sunday. The times below are suggested stops in Western Indonesia Time (WIB). Check museum holiday hours and any exhibition booking before leaving." : "Rencanakan perjalanan ini pada Selasa–Minggu. Jam di bawah adalah saran waktu singgah dalam WIB. Periksa jadwal libur museum dan pemesanan pameran sebelum berangkat."}</p>
+    </section>
+    <section class="around-section route-stops" aria-label={en ? "Route stops" : "Perhentian rute"}>
+      <ol>
+        {stops.map(({time, place, text}) => <li><h2>{time} · <a href={guidePath(lang, place.slug)}>{local(place.name, lang)}</a></h2>
+          <p>{text}</p><a class="button button--ghost" href={mapLink(place)}>{en ? "Map for this stop" : "Peta perhentian"} ↗</a></li>)}
+      </ol>
+      <p>{en ? "With less time, go straight to Kramat and pair the two museums. In heavy rain, use a ride for the transfers and keep the time indoors." : "Jika waktu terbatas, langsung ke Kramat dan padukan kedua museum. Saat hujan deras, gunakan kendaraan untuk berpindah agar waktu di dalam museum tetap cukup."}</p>
+      <h2>{en ? "Optional stops" : "Perhentian tambahan"}</h2>
+      <p><a href={guidePath(lang, "planetarium-jakarta")}>Planetarium Jakarta</a> · {en ? "Use a booked Star Theatre session in place of the opening gallery stop." : "Gunakan sesi Teater Bintang yang sudah dipesan sebagai pengganti kunjungan galeri pertama."}</p>
+      <p><a href="https://iha.kemenbud.go.id/portfolio/museum-kebangkitan-nasional/">{en ? "National Awakening Museum" : "Museum Kebangkitan Nasional"} ↗</a> · {en ? "Visit the former STOVIA school in place of Kenari if you want to focus on Budi Utomo and early nationalist organising." : "Pilih bekas sekolah STOVIA sebagai pengganti Kenari jika ingin mendalami Budi Utomo dan awal gerakan kebangsaan."}</p>
+      <p><a href={guidePath(lang)}>{en ? "Browse nearby places" : "Lihat semua tempat sekitar"} →</a></p>
+    </section>
+  </main>
+  <NearbyFooter {lang} />
+</BaseLayout>
+<style>
+  .route-stops {width:min(100%,56rem); margin:auto; padding-block:2rem 4rem;}
+  .route-stops ol {list-style:decimal; padding-left:1.35rem;}
+  .route-stops li {padding-block:1.4rem; border-bottom:1px solid var(--line);}
+  .route-stops h2 {font:400 clamp(1.7rem,4vw,2.5rem)/1.15 var(--font-display);}
+  .route-stops p {line-height:1.7; margin:1rem 0;}
+  .route-stops a:not(.button) {text-decoration:underline; text-underline-offset:.15em;}
+</style>

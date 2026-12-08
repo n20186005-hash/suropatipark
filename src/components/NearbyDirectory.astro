@@ -17,7 +17,8 @@ const description = en
       <p class="eyebrow eyebrow--clay">TAMAN SUROPATI · JAKARTA</p>
       <h1>{en ? "Places to visit near Suropati Park" : "Tempat wisata sekitar Taman Suropati"}</h1>
       <p>{description}</p>
-      <nav class="directory-jumps" aria-label={en ? "Areas" : "Kawasan"}>
+      <p><a class="button button--ghost" href={guidePath(lang, "cikini-kramat-senen")}>{en ? "Cikini to Senen half-day route" : "Rute setengah hari Cikini ke Senen"} →</a></p>
+        <nav class="directory-jumps" aria-label={en ? "Areas" : "Kawasan"}>
         {groups.map((group, index) => <a class="button button--ghost" href={`#area-${index}`}>{local(group.name, lang)}</a>)}
       </nav>
     </section>
