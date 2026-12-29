@@ -1,6 +1,6 @@
 # Panduan Taman Suropati
 
-Situs panduan berbahasa Indonesia dan Inggris untuk Taman Suropati, Menteng, Jakarta Pusat. Proyek ini adalah panduan non-profit independen—bukan situs resmi pengelola atau pemerintah.
+Situs panduan berbahasa Indonesia dan Inggris untuk Taman Suropati, Menteng, Jakarta Pusat. Panduan independen ini memuat tautan afiliasi Viator pada peta wisata Jakarta. Situs ini bukan situs resmi pengelola atau pemerintah.
 
 ## Stack dan versi terkunci
 

@@ -20,4 +20,4 @@ Setiap blok mengikuti urutan yang konsisten: **fakta pengunjung → konteks → 
 
 ## Konten yang akan dicakup
 
-Bahasa halaman adalah Bahasa Indonesia. Isinya meliputi sejarah Menteng dan taman, biaya masuk, waktu kunjungan, estimasi durasi, akses bandara/bus/taksi, parkir, toilet, kebutuhan makan-minum, penginapan, toko, bahan bakar/pengisian kendaraan, tempat sekitar, FAQ, peta Google dengan lokal `id-ID`, serta kebijakan privasi, syarat layanan, dan pilihan cookie. Rekomendasi komersial akan disebut berdasarkan tipe layanan saja tanpa menyebut pedagang tertentu.
+Bahasa halaman adalah Bahasa Indonesia. Isinya meliputi sejarah Menteng dan taman, biaya masuk, waktu kunjungan, estimasi durasi, akses bandara/bus/taksi, parkir, toilet, kebutuhan makan-minum, penginapan, toko, bahan bakar/pengisian kendaraan, tempat sekitar, FAQ, peta Google dengan lokal `id-ID`, serta kebijakan privasi, syarat layanan, dan pilihan cookie. Beranda menjelaskan kategori layanan. Peta wisata Jakarta memuat pilihan tur berbayar dengan pengungkapan komisi di dekat tautan afiliasi Viator.

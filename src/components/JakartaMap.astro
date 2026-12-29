@@ -103,6 +103,26 @@ const faq=[
 <b>{p.time} {t("menit","min")}</b><p>{p.text}</p>
 {detail&&<a href={"https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(p.name+", Jakarta, Indonesia")}>{t("Cari di peta","Find on map")} ↗</a>}
 </li>)}</ol>
+{!detail && i === 2 && (
+  <aside class="old-town-tour" aria-labelledby="old-town-title">
+    <h3 id="old-town-title">{t("Pilihan tur privat berbayar di Kota Tua", "Optional paid private tour of Kota Tua")}</h3>
+    <p>{t(
+      "Ingin mengunjungi Jembatan Kota Intan dan Sunda Kelapa tanpa mengatur kendaraan sendiri? Tur sekitar lima jam ini mencakup transportasi pulang pergi dengan mobil ber-AC dan pemandu berbahasa Inggris. Tiket Museum Wayang dan Museum Sejarah Jakarta termasuk dalam paket. Makan ditanggung sendiri.",
+      "Want to visit Kota Intan Bridge and Sunda Kelapa without arranging your own rides? This roughly five-hour tour includes round-trip transport in an air-conditioned vehicle, an English-speaking guide and admission to the Wayang and Jakarta History museums. Meals cost extra."
+    )}</p>
+    <p>{t(
+      "Tur ini tidak dapat diakses dengan kursi roda. Cek titik jemput dan akses pelabuhan untuk tanggal pilihan Anda. Anda tetap bisa mengikuti rute di atas secara mandiri dan mengunjungi Taman Suropati secara gratis tanpa memesan tur.",
+      "The tour is not wheelchair accessible. Check pickup arrangements and port access for your date. You can still follow the route above independently and visit Suropati Park for free without booking a tour."
+    )}</p>
+    <p id="old-town-disclosure">{t(
+      "Tautan afiliasi. Kami dapat menerima komisi jika Anda memesan melalui Viator.",
+      "Affiliate link. We may earn a commission if you book through Viator."
+    )}</p>
+    <a class="tour-price" aria-describedby="old-town-disclosure" rel="sponsored"
+      href={"https://www.viator.com/en-ZA/tours/Jakarta/Private-Tour-Half-Day-Jakarta-Old-City-Tour/d4633-45894P9?pid=P00339361&mcid=42383&medium=link&campaign=suropatipark-com"}
+    >{t("Cek harga tur di Viator", "See Viator tour prices")} ↗</a>
+  </aside>
+)}
 </section>)}
 {!detail&&<>
 <h2>{t("Sebelum berangkat","Before you set out")}</h2>
@@ -135,4 +155,9 @@ figcaption{font-size:14px;margin-top:8px}
 summary{display:list-item}
 small{display:block;font-size:15px}
 @media(min-width:700px){.overview{grid-template-columns:340px 1fr}.atlas nav a{font-size:21px}}
+.old-town-tour{background:#eee7d8;border-left:4px solid var(--canopy);padding:clamp(16px,3vw,28px);color:var(--canopy)}
+.atlas .old-town-tour h3{margin:0}
+.atlas .tour-price{display:flex;align-items:center;justify-content:center;box-sizing:border-box;width:100%;max-width:320px;min-height:64px;padding:10px 14px;background:#1e3b35;color:#fff;font-size:17px;font-weight:700;line-height:1.35;text-align:center;text-decoration:none;scroll-margin-block:112px}
+.atlas .tour-price:hover,.atlas .tour-price:focus-visible{background:#112a24;text-decoration:underline}
+@media(max-width:600px){.atlas .tour-price{max-width:none}}
 </style>
