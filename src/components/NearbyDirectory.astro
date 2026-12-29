@@ -18,6 +18,7 @@ const description = en
       <h1>{en ? "Places to visit near Suropati Park" : "Tempat wisata sekitar Taman Suropati"}</h1>
       <p>{description}</p>
       <p><a class="button button--ghost" href={guidePath(lang, "cikini-kramat-senen")}>{en ? "Cikini to Senen half-day route" : "Rute setengah hari Cikini ke Senen"} →</a></p>
+      <p><a class="button button--ghost" href={guidePath(lang, "jakarta-travel-map")}>{en ? "Jakarta map · 5 routes" : "Peta Jakarta · 5 rute"} →</a></p>
         <nav class="directory-jumps" aria-label={en ? "Areas" : "Kawasan"}>
         {groups.map((group, index) => <a class="button button--ghost" href={`#area-${index}`}>{local(group.name, lang)}</a>)}
       </nav>
@@ -40,6 +41,12 @@ const description = en
   <NearbyFooter {lang} />
 </BaseLayout>
 <style>
+  .policy-hero .button { color:var(--paper); min-height:48px; margin-top:12px; line-height:1.4; }
+  .policy-hero .button:focus-visible { outline:3px solid var(--gold); outline-offset:4px; }
+  @media(max-width:600px) {
+    .policy-hero h1 { font-size:clamp(38px,11vw,58px); line-height:1.04; overflow-wrap:anywhere; }
+    .policy-hero .button { width:100%; justify-content:center; }
+  }
   .directory-jumps { display:flex; flex-wrap:wrap; gap:.65rem; margin-top:1.5rem; }
   .directory-area { padding-block:3rem; scroll-margin-top:6rem; }
   .directory-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr)); gap:1.5rem; }

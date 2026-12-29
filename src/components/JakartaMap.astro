@@ -1,0 +1,138 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import NearbyHeader from "./NearbyHeader.astro";
+import NearbyFooter from "./NearbyFooter.astro";
+import {guidePath,otherLanguage,type Locale} from "../data/nearby";
+const {lang,slug}=Astro.props as {lang:Locale,slug:string};
+const t=(id:string,en:string)=>lang==="id"?id:en;
+const map="jakarta-travel-map", river="kali-besar", village="setu-babakan", square="taman-fatahillah";
+const href=(key:string)=>{
+  if(!key) return t("/","/en/");
+  const [page,anchor]=key.split("#");
+  return guidePath(lang,page)+(anchor?"#"+anchor:"");
+};
+const stop=(name:string,key:string,time:string,id:string,en:string)=>({name,key,time,text:t(id,en)});
+const park=stop("Taman Suropati","","25–35", "Mulai pagi di bawah pohon, cari patung ASEAN. Masuk gratis.","Start early under the trees and look for the ASEAN sculptures. Free entry.");
+const routes=[
+{color:"#943c23",name:t("Sejarah Menteng","Menteng history"),hours:"3–4",area:"Menteng",
+tip:t("Untuk pencinta sejarah. Cek jam kedua museum sebelum berangkat dan siapkan identitas. Sisakan 20–35 menit untuk kembali ke taman dengan mobil.","For history readers. Check both museums before leaving and carry ID. Allow 20–35 minutes by car back to the park."),
+points:[park,
+stop("Museum Perumusan Naskah Proklamasi","museum-perumusan-naskah-proklamasi","45–60","Jalan 5–15 menit ke Jl. Imam Bonjol setelah taman. Ikuti urutan ruang perumusan pada pagi hari. Cek tiket di loket.","Walk 5–15 minutes to Jl. Imam Bonjol. Follow the drafting rooms in order during the morning. Check tickets at reception."),
+stop("Museum A.H. Nasution","museum-ah-nasution","35–50","Naik mobil 10–25 menit menjelang siang. Tanyakan akses rumah memorial di pintu. Pilih taman bila anak kurang nyaman dengan kisah kekerasan.","Take a car 10–25 minutes before lunch. Ask at the gate about memorial access. Children sensitive to accounts of violence may prefer the parks.")]},
+{color:"#246340",name:t("Tiga taman","Three parks"),hours:"2½–3½",area:"Menteng",
+tip:t("Untuk pejalan kaki. Tanpa paket wisata. Bawa air dan sisihkan 15–25 menit untuk jalan kembali dari Taman Menteng. Tunggu lampu penyeberangan meski taman sudah terlihat.","For walkers. No tour needed. Carry water and allow 15–25 minutes to walk back from Taman Menteng. Wait for crossings even when the park is in sight."),
+points:[park,stop("Taman Situ Lembang","taman-situ-lembang","25–40","Dari Suropati jalan 10–20 menit ke timur laut saat udara masih sejuk. Amati pantulan pohon dari tepi danau. Gratis.","Walk northeast from Suropati for 10–20 minutes in the cool of the morning. Watch the trees reflected in the lake. Free."),
+stop("Taman Menteng","taman-menteng","30–45","Jalan 20–35 menit ke barat sebelum panas. Cari rumah kaca dari luar. Area taman umum gratis.","Walk west 20–35 minutes before it gets hot. Look for the glasshouses from outside. Public park access is free.")]},
+{color:"#155c88",name:t("Kanal ke teluk","Canal to bay"),hours:"5–7",area:"Kota Tua → Sunda Kelapa",
+tip:t("Untuk peminat kota pelabuhan. Ikuti kanal ke utara, bukan jalur perahu. Pastikan izin masuk pelabuhan hari itu sebelum memesan kendaraan. Sediakan 45–100 menit pulang ke Menteng dan waktu makan.","For maritime history. Follow the canal north by land. Confirm port access that day before booking a ride. Budget lunch and 45–100 minutes for the drive back to Menteng."),
+points:[stop("Kali Besar",river,"30–45","Berangkat pagi dengan mobil dari Suropati, 40–90 menit ke promenade dekat Jl. Kali Besar Timur. Lihat fasad gudang dari ruang publik gratis.","Drive 40–90 minutes from Suropati in the morning to the promenade near Jl. Kali Besar Timur. Study the warehouse fronts from the free public walkway."),
+stop("Jembatan Kota Intan",river+"#intan","15–25","Jalan ke utara 10–20 menit menjelang siang. Foto rangka jembatan dari tepi umum tanpa tiket. Jangan mengandalkan akses melintas.","Walk north 10–20 minutes late in the morning. Photograph the trusses from the public bank for free. Do not count on crossing."),
+stop("Pelabuhan Sunda Kelapa","pelabuhan-sunda-kelapa","30–50","Naik mobil 15–35 menit sebelum makan siang ke gerbang. Tanyakan biaya dan zona yang diizinkan. Bila ditutup, kembali ke Kota Tua.","Ride 15–35 minutes to the gate before lunch. Ask about fees and permitted areas. Return to Kota Tua if closed.")]},
+{color:"#76408c",name:t("Kota Tua bersama anak","Old Town with children"),hours:"5–7",area:"Kota Tua",
+tip:t("Untuk keluarga. Mulai dari barat alun-alun dan akhiri di timur. Cek tiket tiap museum secara terpisah, jangan menjanjikan lokakarya. Sisakan makan siang dan 40–90 menit pulang dengan mobil.","For families. Cross the square west to east. Check each museum ticket separately before promising a workshop. Leave time for lunch and a 40–90 minute drive home."),
+points:[stop("Museum Wayang","museum-wayang","40–60","Naik mobil 40–90 menit dari Suropati pagi hari termasuk jalan dari titik turun. Cek loket, lalu pilih satu tokoh untuk dicari anak.","Allow 40–90 minutes from Suropati by car including the walk from drop-off. Check the ticket desk in the morning and pick one puppet for children to find."),
+stop("Taman Fatahillah",square,"20–30","Jalan 2–5 menit ke lapangan sebelum terik. Duduk di tepi yang teduh. Masuk gratis, sewa sepeda terpisah.","Walk 2–5 minutes onto the square before midday heat. Rest along a shaded edge. Entry is free and bike hire is separate."),
+stop("Museum Seni Rupa dan Keramik","museum-seni-rupa-dan-keramik","40–60","Jalan 5–10 menit menjelang makan siang. Cek tiket masuk lalu cari motif berulang pada keramik. Lewati bila anak lelah.","Walk 5–10 minutes before lunch. Check admission and hunt for repeated patterns on ceramics. Skip if children are tired.")]},
+{color:"#885608",name:t("Kampung Betawi","Betawi village"),hours:"6–8",area:"Jagakarsa",
+tip:t("Untuk penikmat budaya kampung di Jakarta Selatan. Ini kampung budaya perkotaan, bukan sawah pedesaan. Konfirmasi acara sebelum berangkat. Sepakati titik jemput, sisakan makan dan 60–120 menit kembali ke Menteng.","For village traditions within South Jakarta. This is an urban cultural village, with no rice-field trek. Confirm events before leaving. Agree on pickup and allow lunch plus 60–120 minutes back to Menteng."),
+points:[stop("Museum Betawi",village,"45–60","Naik mobil 60–120 menit dari Suropati pagi hari ke Zona A. Tanyakan tiket di pintu dan perhatikan peralatan rumah tangga.","Drive 60–120 minutes from Suropati in the morning to Zone A. Ask at the door about tickets and look for household tools."),
+stop("Amfiteater Setu Babakan",village+"#stage","15–30","Jalan 5–10 menit dalam kompleks sebelum siang. Lihat panggung dari area terbuka. Jadwal dan tiket pertunjukan terpisah.","Walk 5–10 minutes within the complex before noon. View the stage from the open area. Performances have separate schedules and admission."),
+stop("Danau Setu Babakan",village+"#lake","45–75","Jalan 10–25 menit mengikuti akses umum setelah makan. Pilih warung teduh di tepian. Kuliner berbayar, cek akses setempat.","Walk 10–25 minutes via public paths after lunch. Choose a shaded lakeside stall. Pay for food and check local access.")]}
+];
+const guides:Record<string,[string,string,string,number]> = {
+ [river]:["Kali Besar & Jembatan Kota Intan",t("Susuri kanal Kota Tua ke utara. Temukan titik foto jembatan dan pilih akses menuju Sunda Kelapa.","Follow the Old Town canal north. Find a bridge viewpoint and plan the transfer to Sunda Kelapa."),t("Mulai di sisi timur kanal. Dari seberang air, cari deretan pintu bongkar muat. Tetap di sisi yang sama saat menuju jembatan angkat agar tak perlu menyeberang dua kali. Bila jalur tepian terputus, kembali ke jalan umum dan pesan mobil dari lokasi aman.","Start on the east bank. Across the water, look for rows of loading doors. Stay on this bank toward the drawbridge to avoid crossing twice. If the path ends, return to a public street for pickup."),2],
+ [square]:["Taman Fatahillah",t("Rencanakan jeda di alun-alun Kota Tua antara Museum Wayang dan koleksi keramik.","Plan a break on the Old Town square between the puppet museum and the ceramics collection."),t("Jadikan fasad Museum Sejarah Jakarta di selatan sebagai patokan bertemu. Saat menghadap bangunan itu, Museum Wayang ada di kanan dan keramik di kiri. Dampingi anak melintasi jalur sepeda dan tentukan lokasi jemput di luar area pejalan kaki.","Use the Jakarta History Museum façade on the south side as a meeting point. Facing it, puppets are on your right and ceramics on your left. Escort children across bicycle traffic and arrange pickup outside the pedestrian area."),3],
+ [village]:["Setu Babakan",t("Jelajahi kampung Betawi di Jagakarsa. Atur kunjungan museum, panggung dan tepi danau dalam sehari.","Explore Betawi traditions in Jagakarsa. Plan the museum, amphitheatre and lakeside in one day."),t("Sebut Zona A Perkampungan Budaya Betawi saat memesan mobil agar tidak turun jauh di sisi lain danau. Bandingkan bentuk atap di kompleks dengan bentuk rumah dalam pameran. Tanyakan arah keluar terdekat ke danau pada petugas dan minta izin sebelum memotret warga.","Specify Zone A of Perkampungan Budaya Betawi for drop-off to avoid the far bank. Compare roof shapes in the compound with the houses depicted in the exhibits. Ask staff for the nearest lakeside exit and seek permission before photographing residents."),4]
+};
+const detail=guides[slug];
+const title=detail?detail[0]+" | Jakarta":t("Peta Wisata Jakarta dari Taman Suropati | 5 Rute","Jakarta Travel Map from Suropati Park | 5 Routes");
+const description=detail?detail[1]:t("Pilih satu dari lima rute Jakarta dari Taman Suropati. Bandingkan waktu jalan kaki, perjalanan mobil, tiket dan jeda untuk anak.","Choose one of five Jakarta routes from Suropati Park. Compare walking times, car transfers, ticket checks and breaks for children.");
+const faq=[
+[t("Hanya punya tiga jam?","Only three hours?"),t("Pilih tiga taman. Bila terlambat, kembali dari Situ Lembang.","Choose the parks. If running late, turn back at Situ Lembang.")],
+[t("Bisa tanpa mobil?","Can I skip the car?"),t("Ya untuk tiga taman. Untuk utara atau selatan, cek rute angkutan hari itu dan hitung ulang waktu transit.","Yes for the parks. For the north or south, check public transport on the day and recalculate transfer times.")],
+[t("Bagaimana jika hujan deras?","What if it pours?"),t("Tunda kanal dan danau. Pilih satu museum yang sudah mengonfirmasi buka dan tunggu hujan reda sebelum menyeberang.","Postpone the canal and lake. Pick one museum confirmed open and wait out the rain before crossing.")],
+[t("Perlu tiket untuk seluruh keluarga?","Is there one family ticket?"),t("Jangan mengandalkan tiket terusan. Cek tarif anak di masing-masing museum sebelum membeli. Lapangan bisa menjadi jeda gratis.","Plan for separate admission. Check child rates at each museum before buying. The square makes a free break.")]];
+---
+<BaseLayout {title} {description} {lang} alternate={guidePath(otherLanguage(lang),slug)}>
+<NearbyHeader {lang} {slug}/>
+<main id="guide-main" class="atlas">
+<p class="eyebrow">TAMAN SUROPATI · JAKARTA</p>
+<h1>{detail?detail[0]:t("Dari Taman Suropati, pilih satu dari lima rute Jakarta","Five ways to explore Jakarta from Suropati Park")}</h1>
+{detail?<><p>{description}</p><p>{detail[2]}</p><a href={href(map)+"#r"+(detail[3]+1)}>← {routes[detail[3]].name}</a></>:<>
+<p>{t("Punya waktu hingga makan siang? Tetap di Menteng untuk sejarah atau taman. Sisihkan hari lain untuk kanal dan teluk, museum anak di Kota Tua, atau kampung Betawi di selatan. Angka berikut adalah perkiraan pulang pergi dari Suropati termasuk jeda, bukan waktu lalu lintas langsung.","Free until lunch? Stay in Menteng for history or parks. Save a separate day for the canal and bay, a family museum outing in Kota Tua or the Betawi village down south. Times are round-trip planning estimates from Suropati with breaks. Check traffic before leaving.")}</p>
+<div class="overview">
+<figure>
+<svg role="img" aria-labelledby="atlasTitle" viewBox="0 0 280 392" width="280" height="392">
+<title id="atlasTitle">{t("Peta skematis lima rute dari Menteng, utara di atas","Five routes from Menteng, north at top")}</title>
+<rect width="280" height="392" fill="#f8f1de" rx="18"/>
+<path d="M0 0H280V53Q204 39 115 61T0 58Z" fill="#c6e5ec"/>
+<path d="M73 43Q69 88 77 120T127 197T131 299" stroke="#c6e5ec" stroke-width="8" fill="none"/>
+<g fill="none" stroke="#5d8f9e" stroke-width="2" stroke-linecap="round">
+<path d="M19 42q6 5 12 0t12 0t12 0m106 -14q5 5 10 0t10 0t10 0M119 46q5 4 10 0t10 0"/>
+</g>
+<g fill="#e8d3ac" stroke="#71593f" stroke-width="1.6" stroke-linejoin="round">
+<path d="M26 242v-23l19-12 19 12v23zm-4-23h46m-34 6v11m11-11v11m11-11v11m-33 7h44"/>
+<path d="M204 349v-20l16-13 17 13v20zm-6-19 22-18 23 18zM216 348v-12h8v12"/>
+</g>
+{[[31,305],[51,314],[238,160],[217,169]].map(([x,y])=><g transform={"translate("+x+" "+y+")"}>
+<path fill="#b9d0ab" stroke="#386145" d="M-9 1Q-14-12 0-19Q15-12 9 1Q1 9-9 1Z"/>
+<path stroke="#386145" stroke-width="2" d="M0 12V-9M0 1L-5-4"/>
+</g>)}
+<ellipse cx="152" cy="353" rx="37" ry="14" fill="#c6e5ec"/>
+<g fill="#193c36" font-size="16" font-weight="600">
+<text x="17" y="28">{t("Teluk Jakarta","Jakarta Bay")}</text><text x="232" y="30">↑ {t("U","N")}</text>
+<text x="96" y="75">Sunda Kelapa</text><text x="15" y="158">Kota Tua</text>
+<text x="103" y="210">Menteng</text><text x="88" y="385">Setu Babakan</text>
+</g>
+{["M231 248L192 247L173 223","M141 184L172 167L85 171","M75 120L71 94L72 63","M104 116L144 117L184 114","M113 324L144 329L170 350"].map((d,i)=><g stroke={routes[i].color}>
+<path {d} fill="none" stroke-width="4" stroke-dasharray="6 4"/>
+{d.slice(1).split("L").map(pair=><circle cx={pair.split(" ")[0]} cy={pair.split(" ")[1]} r="5" fill="white" stroke-width="3"/>)}
+</g>)}
+{[[260,249],[57,180],[41,95],[215,114],[83,324]].map(([x,y],i)=><g><circle cx={x} cy={y} r="14" fill={routes[i].color}/><text x={x} y={y+6} text-anchor="middle" fill="white" font-size="17" font-weight="700">{i+1}</text></g>)}
+<text x="95" y="286" fill="#193c36" font-size="16">↓ Jagakarsa</text>
+</svg>
+<figcaption>{t("Skema kawasan, bukan skala jalan.","District sketch, not to scale.")}</figcaption>
+</figure>
+<nav aria-label={t("Pilih rute","Choose a route")}>{routes.map((r,i)=><a href={"#r"+(i+1)} style={{color:r.color}}>{i+1} · {r.name}<small>{r.hours} {t("jam","hours")}</small></a>)}</nav>
+</div></>}
+{routes.map((r,i)=>(!detail||detail[3]===i)&&<section id={"r"+(i+1)} style={{"--ink":r.color}}>
+<h2>{i+1} · {r.name}</h2>
+<strong>{r.area} · {r.hours} {t("jam","hours")}</strong><p>{r.tip}</p>
+<ol>{r.points.map((p,j)=><li id={p.key.split("#")[1]}>
+<h3>{j+1}. {detail&&p.key.split("#")[0]===slug?p.name:<a href={href(p.key)}>{p.name}</a>}</h3>
+<b>{p.time} {t("menit","min")}</b><p>{p.text}</p>
+{detail&&<a href={"https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(p.name+", Jakarta, Indonesia")}>{t("Cari di peta","Find on map")} ↗</a>}
+</li>)}</ol>
+</section>)}
+{!detail&&<>
+<h2>{t("Sebelum berangkat","Before you set out")}</h2>
+<p>{t("Saat musim hujan utamakan pagi dan cek prakiraan. Periksa jam terakhir masuk sehari sebelumnya dan ulangi pagi itu. Simpan salinan paspor, izin masuk, asuransi dan rute secara luring. Siapkan rupiah kecil untuk warung, cek penerimaan kartu dan saldo kartu transportasi. Bawa adaptor C/F serta data seluler untuk penjemputan.","In rainy months start early and check forecasts. Verify last admission the day before and again that morning. Keep offline copies of passports, entry documents, insurance and routes. Carry small rupiah notes for stalls, confirm card acceptance and check your transit balance. Bring a C/F adapter and mobile data for pickup.")}</p>
+<p>{t("Jaga tas di keramaian, berpakaian sopan di tempat ibadah dan cek biaya layanan sebelum memberi tip. Untuk keadaan darurat di Jakarta hubungi ","Keep bags close in crowds, dress modestly at religious sites and check service charges before tipping. For emergencies in Jakarta call ")}<a href="https://www.jakarta.go.id/index.php/services/layanan-darurat-new">112</a>.</p>
+<h2>FAQ</h2>{faq.map(([q,a])=><details><summary>{q}</summary><p>{a}</p></details>)}
+</>}
+<p><a href={href("cikini-kramat-senen")}>Cikini → Kramat → Senen</a> · <a href={guidePath(lang)}>{t("Tempat sekitar","Nearby places")}</a></p>
+<p>{t("Rujukan","References")} · <a href="https://www.jakarta.go.id/museum">Museum Jakarta</a> · <a href="https://www.jakarta.go.id/index.php/page/taman-untuk-joging-di-jakarta">{t("Taman kota","City parks")}</a> · <a href="https://enjoy.jakarta.go.id/article/museum-naskah-proklamasi">Jakarta Tourism</a> · <a href="https://selatan.jakarta.go.id/upload/buletin/202504221444-halo-jaksel-edisi-104.pdf#page=21">Halo Jaksel</a> · <a href="https://www.indonesia.travel/id/id/muslim-friendly-travel/attraction/perkampungan-budaya-betawi">Setu Babakan</a> · <a href="https://barat.jakarta.go.id/berita/gubernur-resmikan-revitalisasi-kota-tua">Kota Tua</a></p>
+</main>
+<NearbyFooter {lang}/>
+</BaseLayout>
+<style>
+.atlas{width:min(100% - 32px,850px);margin:3rem auto;line-height:1.7;overflow-wrap:anywhere}
+.atlas h1,.atlas h2,.atlas h3{font-family:var(--font-display);line-height:1.15;margin:1em 0 .5em}
+.atlas h1{font-size:clamp(32px,6vw,66px)}
+.atlas h2{font-size:clamp(26px,4vw,40px);color:var(--ink,#163e34)}
+.atlas h3{font-size:23px}
+.atlas p{margin:1em 0;max-width:68ch}
+.atlas a{text-decoration:underline;text-underline-offset:4px}
+.atlas :focus-visible{outline:3px solid #943c23;outline-offset:3px}
+.atlas section,.atlas li{scroll-margin-top:110px;border-top:1px solid var(--ink);padding:1rem 0}
+.atlas section{border-width:4px;margin:2rem 0}
+.atlas ol{list-style:none;padding:0}
+.overview{display:grid;align-items:center;gap:24px;margin:2rem 0}
+figure{margin:0}
+svg{display:block;width:100%;height:auto}
+figcaption{font-size:14px;margin-top:8px}
+.atlas nav a,summary{display:block;min-height:54px;padding:14px 6px;border-bottom:1px solid currentColor;font-weight:700;cursor:pointer}
+summary{display:list-item}
+small{display:block;font-size:15px}
+@media(min-width:700px){.overview{grid-template-columns:340px 1fr}.atlas nav a{font-size:21px}}
+</style>
